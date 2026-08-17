@@ -1068,6 +1068,14 @@ background: linear-gradient(90deg, rgba(252, 107, 87, 1) 0%, rgba(19, 168, 158, 
     overflow: visible !important;
 }
 
+.nav-ab:hover {
+    background: linear-gradient(90deg, rgba(252, 107, 87, 1) 0%, rgba(19, 168, 158, 1) 100%) !important;
+}
+
+.nav-ab .absolute-hover-bottom {
+    display: none !important;
+}
+
 .nav-ab::before {
     content: "";
     position: absolute;
@@ -2358,6 +2366,11 @@ img {
   object-fit: cover;
   border: 0;
   background: none;
+}
+
+.sibiu-event-image {
+  height: 370px;
+  object-position: center top;
 }
 
 .teambuilding-service-contact {
