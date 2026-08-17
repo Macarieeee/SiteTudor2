@@ -94,6 +94,115 @@ html {
   }
 }
 
+/* Layout stabil pentru sectiunea introductiva si statisticile de pe homepage */
+.corporate-success {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: 72px clamp(24px, 6vw, 96px);
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(320px, 0.95fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(56px, 8vw, 140px);
+}
+
+.corporate-success .text {
+  min-width: 0;
+  max-width: 700px;
+}
+
+.corporate-success .text p {
+  margin: 0;
+  padding-top: 0 !important;
+  line-height: 1.45;
+}
+
+.corporate-success .stats {
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr) 1px minmax(0, 1fr);
+  gap: clamp(18px, 2vw, 38px);
+  align-items: center;
+}
+
+.corporate-success .stat-box {
+  min-width: 0;
+  text-align: center;
+}
+
+.corporate-success .stat-box h2 {
+  margin: 0;
+  font-size: 48px;
+  line-height: 1;
+}
+
+.corporate-success .stat-box p {
+  margin: 12px 0 0;
+  line-height: 1.3;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+
+.corporate-success .divider {
+  width: 1px;
+  height: 40px;
+}
+
+@media (max-width: 900px) {
+  .corporate-success {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    padding: 56px clamp(24px, 7vw, 64px);
+    text-align: center;
+  }
+
+  .corporate-success .text {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .corporate-success .stats {
+    gap: clamp(12px, 3vw, 28px);
+  }
+}
+
+@media (max-width: 600px) {
+  .corporate-success {
+    gap: 38px;
+    padding: 44px 20px;
+  }
+
+  .corporate-success .text p {
+    font-size: 17px !important;
+  }
+
+  .corporate-success .stats {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 24px;
+  }
+
+  .corporate-success .stat-box {
+    width: min(100%, 340px);
+  }
+
+  .corporate-success .stat-box h2 {
+    font-size: 40px;
+  }
+
+  .corporate-success .stat-box p {
+    margin-top: 8px;
+    font-size: 17px !important;
+  }
+
+  .corporate-success .divider {
+    width: 72px;
+    height: 1px;
+  }
+}
+
 .hero-slider {
   position: relative;
   width: 100%;
@@ -955,6 +1064,45 @@ background: linear-gradient(90deg, rgba(252, 107, 87, 1) 0%, rgba(19, 168, 158, 
     background: #FC6B57;
 background: linear-gradient(90deg, rgba(252, 107, 87, 1) 0%, rgba(19, 168, 158, 1) 100%);
     color: #000000!important;
+    position: relative !important;
+    overflow: visible !important;
+}
+
+.nav-ab::before {
+    content: "";
+    position: absolute;
+    z-index: 3;
+    top: -10px;
+    left: -7px;
+    width: 42px;
+    height: 20px;
+    background: url("assets/icon-new.png") center / 42px 42px no-repeat;
+    pointer-events: none;
+    transform-origin: center;
+    animation: nav-ab-icon-pulse 1.4s ease-in-out infinite !important;
+    will-change: transform;
+}
+
+/* Ordinea intrebarilor din FAQ-ul paginii principale */
+#faq .vertical-left-top-16px-gap.w-tab-menu {
+  display: flex;
+  flex-direction: column;
+}
+
+#faq .faq-accordion[data-w-tab="Tab 5"] { order: 1; }
+#faq .faq-accordion[data-w-tab="Tab 2"] { order: 2; }
+#faq .faq-accordion[data-w-tab="Tab 4"] { order: 3; }
+#faq .faq-accordion[data-w-tab="Tab 6"] { order: 4; }
+#faq .faq-accordion[data-w-tab="Tab 3"] { order: 5; }
+#faq .faq-accordion[data-w-tab="Tab 1"] { order: 6; }
+
+@keyframes nav-ab-icon-pulse {
+    0%, 100% {
+        transform: scale(0.88);
+    }
+    50% {
+        transform: scale(1.08);
+    }
 }
 
 .features-section {
@@ -1871,7 +2019,8 @@ img {
   gap: 40px;
 
   width: 75vw;
-  height: 80vh;
+  height: auto;
+  min-height: 0;
   margin: 0 auto;
 
   padding: 28px 36px;
@@ -2271,7 +2420,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100%;
+  height: clamp(380px, 58vh, 540px);
 }
 
 .service-card-media img {
@@ -2326,7 +2475,7 @@ img {
 @media (max-width: 1400px) {
   .service-card-inner {
     grid-template-columns: minmax(0, 1fr) minmax(480px, 0.95fr);
-    min-height: 760px;
+    min-height: 0;
     gap: 36px;
     padding: 28px 34px;
   }
@@ -2341,7 +2490,7 @@ img {
   }
 
   .service-card-media img {
-    height: 500px;
+    height: 100%;
   }
 
   .service-button {
@@ -2358,7 +2507,7 @@ img {
   }
 
   .service-card-inner {
-    height: calc(100vh - 88px);
+    height: auto;
     min-height: 0;
     gap: 24px;
     padding: 20px 26px;
@@ -3549,6 +3698,71 @@ section.section > [data-hero-slider] {
 @media (max-width: 991px) {
   .contact-three-column-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Spatiere compacta intre sectiunile paginii principale */
+.corporate-success {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+#about.section {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-top: 24px !important;
+  padding-bottom: 24px !important;
+}
+
+#services.services-stack-section {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-top: 24px;
+}
+
+#services .services-heading {
+  margin-bottom: 24px;
+}
+
+#services .services-stack {
+  min-height: 0;
+  padding-bottom: 20px;
+}
+
+#faq.section {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-top: 24px !important;
+  padding-bottom: 32px !important;
+}
+
+@media (max-width: 640px) {
+  .corporate-success {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  #about.section {
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+  }
+
+  #services.services-stack-section {
+    padding-top: 20px;
+  }
+
+  #services .services-heading {
+    margin-bottom: 20px;
+  }
+
+  #services .services-stack {
+    min-height: 0;
+    padding-bottom: 16px;
+  }
+
+  #faq.section {
+    padding-top: 20px !important;
+    padding-bottom: 28px !important;
   }
 }
 
