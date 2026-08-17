@@ -23,8 +23,8 @@ const HERO_SLIDES = {
   ],
   incentives: [
     "assets/Incentives-Slider1.webp",
-    "assets/Incentives-Slider2.webp",
-    "assets/Incentives-Slider3.webp",
+    "assets/AB0A9352.jpg",
+    "assets/Total & Napoca Rally Academy-0006.jpg",
   ],
   "ab-experiences": [
     "assets/ABExperience-Slider1.webp",
