@@ -12,7 +12,7 @@ const HERO_SLIDES = {
     "assets/CorporateEvents-Slider3.webp",
   ],
   "marketing-pr": [
-    "assets/Marketing&PR-Slider1.webp",
+    "assets/Marketing&PR-Slider1.jpg",
     "assets/Marketing&PR-Slider2.webp",
     "assets/Marketing&PR-Slider3.webp",
   ],
