@@ -7,6 +7,29 @@ body {
   width: 100%;
   max-width: 100%;
   overflow-x: clip;
+  font-family: "Barlow", sans-serif;
+}
+
+body button,
+body input,
+body select,
+body textarea {
+  font-family: "Barlow", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Libre Baskerville", serif !important;
+}
+
+h2 {
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.045em;
 }
 
 .banner-top {
@@ -238,7 +261,7 @@ html {
 }
 
 .hero-content h1 {
-  font-family: "fraunces-variable", sans-serif;
+  font-family: "Libre Baskerville", serif;
   text-transform: uppercase;
   font-size: 6em;
   font-weight: 700;
@@ -376,6 +399,10 @@ html {
   margin-bottom: 0;
 }
 
+._24px-title-bold {
+  font-size: 20px !important;
+}
+
 @media screen and (max-width: 479px) {
   .service-sticky-card {
     width: 90vw !important;
@@ -441,6 +468,11 @@ html {
 
 .partner-logo {
   height: 100px !important;
+}
+
+.clients-logo-section .infinity-item-container {
+  gap: 24px !important;
+  column-gap: 24px !important;
 }
 
 textarea {
@@ -712,6 +744,25 @@ textarea {
     flex-direction: column;
     text-align: center;
   }
+
+  .footer .footer-top,
+  .footer .footer-wrapper,
+  .footer .copyrights-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+  }
+
+  .footer .footer-top > *,
+  .footer .footer-wrapper > *,
+  .footer .copyrights-bottom > * {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    margin-inline: 0;
+    box-sizing: border-box;
+  }
 }
 
 
@@ -785,6 +836,104 @@ textarea {
 .team-thumbnail {
     aspect-ratio: auto!important;
 }
+.section.about-values-section {
+  padding-block: 40px;
+}
+
+.about-values-section > .container {
+  max-width: 1120px;
+}
+
+.about-values-section .title-bar {
+  margin-bottom: 24px;
+}
+
+.about-values-section .heading {
+  font-size: clamp(26px, 3vw, 36px);
+  line-height: 1.2;
+}
+
+.about-values-section .award-block {
+  gap: 28px;
+}
+
+.about-values-section .award-thumbnail-absolute {
+  width: 30%;
+  aspect-ratio: auto;
+  height: 100%;
+  object-fit: cover;
+  overflow: hidden;
+}
+
+.about-values-section .initial-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-values-section .award-row {
+  width: 66%;
+}
+
+.about-values-section .award-full-block {
+  padding: 18px 0 18px 12px;
+  min-height: 0;
+}
+
+.about-values-section .award-image-title-wrapper {
+  gap: 18px;
+  max-width: none;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.about-values-section .award-logo {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  object-fit: contain;
+}
+
+.about-values-section ._24px-text-white-500 {
+  font-size: 19px;
+  line-height: 1.3;
+}
+
+.about-values-section .text-block {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+@media (max-width: 991px) {
+  .about-values-section .award-row {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .section.about-values-section {
+    padding-block: 28px;
+  }
+
+  .about-values-section .award-full-block {
+    padding: 16px 0;
+  }
+
+  .about-values-section .award-image-title-wrapper {
+    gap: 12px;
+  }
+
+  .about-values-section .award-logo {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+  }
+
+  .about-values-section ._24px-text-white-500 {
+    font-size: 18px;
+  }
+}
+
 .team-grid {
     grid-column-gap: 30px;
     grid-row-gap: 30px;
@@ -838,7 +987,7 @@ textarea {
 
 /* Compacteaza intreaga zona "Avant Business in cifre" intr-un viewport desktop. */
 .about-stats-section {
-  padding-top: clamp(44px, 6vh, 70px) !important;
+  padding-top: clamp(20px, 3vh, 32px) !important;
   padding-bottom: clamp(44px, 6vh, 70px) !important;
 }
 
@@ -1198,6 +1347,18 @@ background: linear-gradient(90deg, rgba(252, 107, 87, 1) 0%, rgba(19, 168, 158, 
   font-size: 18px;
   line-height: 1.6;
   opacity: 0.9;
+}
+
+.bottom-extra-text {
+  padding-bottom: 24px;
+}
+
+.values-lead {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 21px;
+  font-weight: 700;
+  text-align: center;
 }
 
 /* responsive */
@@ -2054,7 +2215,7 @@ img {
   gap: 18px;
   border: 2px solid #ff715b;
   border-radius: 999px;
-  padding: 16px 24px 16px 20px;
+  padding: 20px 24px 20px 20px;
   margin-bottom: 28px;
   max-width: 100%;
 }
@@ -2074,7 +2235,7 @@ img {
     align-items: center;
     gap: 18px;
     border-radius: 999px;
-    padding: 16px 24px 16px 20px;
+    padding: 20px 24px 20px 20px;
     margin-bottom: 28px;
     max-width: 100%;
     z-index: 1;
@@ -2114,7 +2275,7 @@ img {
     gap: 18px;
     border: 2px solid #13a89e;
     border-radius: 999px;
-    padding: 16px 24px 16px 20px;
+    padding: 20px 24px 20px 20px;
     margin-bottom: 28px;
     max-width: 100%;
     z-index: 1;
@@ -2130,7 +2291,7 @@ img {
 
 .service-name {
   margin: 0;
-  font-size: clamp(24px, 1.8vw, 42px);
+  font-size: clamp(22px, 1.6vw, 38px);
   line-height: 1;
   font-weight: 700;
   letter-spacing: -0.03em;
@@ -2146,6 +2307,7 @@ img {
 }
 
 .service-button {
+  margin-top: 24px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -2168,7 +2330,7 @@ img {
 
 @media (min-width: 992px) {
   .service-button {
-    margin-top: 16px;
+    margin-top: 32px;
   }
 }
 
@@ -2505,7 +2667,7 @@ img {
   }
 
   .service-name {
-    font-size: clamp(28px, 3vw, 46px);
+    font-size: clamp(24px, 2.5vw, 40px);
   }
 
   .service-card-media img {
@@ -2542,7 +2704,7 @@ img {
   .service-title-pill-ab,
   .service-title-pill-btm {
     gap: 12px;
-    padding: 10px 16px 10px 14px;
+    padding: 14px 16px 14px 14px;
     margin-bottom: 14px;
   }
 
@@ -2559,7 +2721,7 @@ img {
   }
 
   .service-name {
-    font-size: clamp(22px, 2.2vw, 32px);
+    font-size: clamp(20px, 2vw, 28px);
   }
 
   .service-description {
@@ -2621,7 +2783,7 @@ img {
   .service-title-pill-ab,
   .service-title-pill-btm {
     gap: 14px;
-    padding: 16px 20px 16px 18px;
+    padding: 20px 20px 20px 18px;
     margin-bottom: 24px;
   }
 
@@ -2632,7 +2794,7 @@ img {
   }
 
   .service-name {
-    font-size: 32px;
+    font-size: 28px;
   }
 
   .service-description {
@@ -2829,6 +2991,25 @@ img {
   transition-delay: 0.46s;
 }
 
+/* Let the travel introduction and service grids use the space of the former sidebar. */
+.container.business-travel-content-container {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: clamp(16px, 4vw, 64px);
+  box-sizing: border-box;
+}
+
+.business-travel-content-container > .main-block.business-travel-black {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  flex: none;
+  margin-inline: 0;
+  box-sizing: border-box;
+}
+
 .main-block.business-travel-black {
     background: #000;
     color: #fff;
@@ -2858,6 +3039,7 @@ img {
 
   .business-travel-black .bt-intro {
     color: #fff;
+    text-align: center;
     font-size: 15px;
     line-height: 1.65;
     margin: 0 0 34px;
@@ -2965,6 +3147,122 @@ img {
       height: 210px;
     }
   }
+
+/* Business Travel photo cards: large images with readable text overlays. */
+.business-travel-content-container .bt-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(24px, 3vw, 48px);
+  row-gap: 0;
+  grid-auto-rows: minmax(150px, 1fr) auto auto;
+  margin-bottom: clamp(24px, 3vw, 48px);
+}
+
+.business-travel-content-container .bt-card {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  row-gap: 0;
+  padding: 0 clamp(22px, 2vw, 32px) 32px;
+  margin-bottom: clamp(24px, 3vw, 48px);
+  min-width: 0;
+  min-height: 960px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 32px;
+  background: #0b1519;
+  text-align: left;
+}
+
+.business-travel-content-container .bt-card > img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border-radius: 0;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 700ms ease;
+}
+
+.business-travel-content-container .bt-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(5, 10, 14, 0.06) 0%, rgba(5, 10, 14, 0.2) 28%, rgba(5, 10, 14, 0.78) 57%, rgba(5, 10, 14, 0.96) 100%);
+}
+
+/* Shared rows align both titles and descriptions, even when their line counts differ. */
+.business-travel-content-container .bt-card-content {
+  display: contents;
+}
+
+.business-travel-content-container .bt-card h4 {
+  grid-row: 2;
+  align-self: start;
+  margin: 0 0 16px;
+  color: #fff;
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-size: clamp(22px, 1.75vw, 29px);
+  font-weight: 700;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.business-travel-content-container .bt-card p {
+  grid-row: 3;
+  align-self: start;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: clamp(16px, 1.1vw, 18px);
+  line-height: 1.6;
+}
+
+.business-travel-content-container .bt-card p strong {
+  color: #73e0d4;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .business-travel-content-container .bt-card:hover > img {
+    transform: scale(1.05);
+  }
+}
+
+@media (max-width: 1100px) {
+  .business-travel-content-container .bt-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .business-travel-content-container .bt-card {
+    min-height: 860px;
+  }
+}
+
+@media (max-width: 600px) {
+  .business-travel-content-container > .main-block.business-travel-black {
+    padding-inline: 0;
+  }
+
+  .business-travel-content-container .bt-grid {
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 24px;
+  }
+
+  .business-travel-content-container .bt-card {
+    min-height: 760px;
+    border-radius: 28px;
+  }
+
+  .business-travel-content-container .bt-card {
+    padding: 0 24px 28px;
+    margin-bottom: 24px;
+  }
+}
 
 .hero-slider,
 .hero-slider-btm {

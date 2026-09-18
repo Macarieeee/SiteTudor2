@@ -18252,7 +18252,9 @@
                     config: {
                       delay: 0,
                       easing: "",
-                      duration: 3e4,
+                      duration: window.matchMedia("(max-width: 767px)").matches
+                        ? 15000
+                        : 3e4,
                       target: {
                         useEventTarget: "CHILDREN",
                         selector: ".infinity-item-container",
