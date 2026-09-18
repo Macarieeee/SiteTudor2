@@ -2166,6 +2166,12 @@ img {
   opacity: 0.94;
 }
 
+@media (min-width: 992px) {
+  .service-button {
+    margin-top: 16px;
+  }
+}
+
 .service-title-pill-exclusive {
   border-color: #C8AD7F !important;
 }
@@ -3027,6 +3033,16 @@ section.section > [data-hero-slider] {
 .hero-content {
   position: relative;
   z-index: 2;
+}
+
+@media screen and (max-height: 800px) {
+  .hero-slider[data-hero-slider="home"] .hero-content {
+    position: absolute;
+    right: 0;
+    bottom: 24px;
+    left: 0;
+    margin-top: 0;
+  }
 }
 
 .custom-cursor-dot,
