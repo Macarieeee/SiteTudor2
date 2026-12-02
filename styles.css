@@ -960,11 +960,7 @@ textarea {
 }
 
 .about-intro-gallery {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  grid-template-rows: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  height: clamp(500px, 52vw, 690px);
+  min-width: 0;
 }
 
 .about-intro-image {
@@ -974,13 +970,9 @@ textarea {
   overflow: hidden;
 }
 
-.about-intro-image-main {
-  grid-row: 1 / 3;
-}
-
 .about-intro-image img {
   width: 100%;
-  height: 100%;
+  height: auto;
   display: block;
   object-fit: cover;
 }
@@ -1046,10 +1038,6 @@ textarea {
     gap: 42px;
   }
 
-  .about-intro-gallery {
-    height: clamp(430px, 72vw, 620px);
-  }
-
   .about-stats-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     grid-template-rows: none !important;
@@ -1058,18 +1046,6 @@ textarea {
 }
 
 @media screen and (max-width: 600px) {
-  .about-intro-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: 1.15fr 0.85fr;
-    gap: 10px;
-    height: 480px;
-  }
-
-  .about-intro-image-main {
-    grid-column: 1 / 3;
-    grid-row: 1;
-  }
-
   .about-intro-image {
     border-radius: 12px;
   }
@@ -4096,5 +4072,46 @@ section.section > [data-hero-slider] {
 @media (max-width: 767px) {
   .contact-three-column-grid {
     grid-template-columns: 1fr !important;
+  }
+}
+
+.about-corporate-video {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #000;
+}
+
+.about-corporate-video > video {
+  display: block;
+  position: static;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1920 / 818;
+  object-fit: contain;
+}
+
+.about-corporate-section .product-bar-texts-vertical {
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.about-corporate-section .heading {
+  font-size: clamp(28px, 3.5vw, 56px);
+  line-height: 1.15;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.about-corporate-section .about-corporate-video {
+  /* Reserve space for navigation, the title and vertical spacing. */
+  width: min(100%, 1200px, max(280px, calc(234.72svh - 704px)));
+  margin-inline: auto;
+}
+
+@media (max-width: 767px) {
+  .about-corporate-section .product-bar-texts-vertical {
+    gap: 12px;
+    margin-bottom: 20px;
   }
 }
