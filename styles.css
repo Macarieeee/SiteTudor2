@@ -33,7 +33,7 @@ h2 {
 }
 
 .banner-top {
-    background-image: linear-gradient(180deg, var(--transparent), var(--background)), linear-gradient(to bottom, #0006, #0006), url(https://cdn.prod.website-files.com/67d1a26…/67d1a26…_Branding.avif);
+    background-image: linear-gradient(180deg, var(--transparent), var(--background)), linear-gradient(to bottom, #0006, #0006);
     background-position: 0 0, 0 0, 0 0;
     background-size: auto, auto, auto;
     min-height: auto !important;
@@ -766,9 +766,14 @@ textarea {
 }
 
 
-.accordion-switch {
-  white-space: nowrap !important;
-  ;
+.accordion-switch > .faq-title-18px {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.accordion-switch > .dropdown-cross-animation {
+  flex-shrink: 0;
 }
 /* 
 .benefits-section {
@@ -792,8 +797,7 @@ textarea {
 .banner-top {
   background-image:
   linear-gradient(180deg, var(--transparent), var(--background)),
-    linear-gradient(to bottom, #0006, #0006),
-    url("Bestmarketingagency-aboutus.jpg")!important;
+    linear-gradient(to bottom, #0006, #0006)!important;
     background-size: cover!important;
   background-position: center!important;
   background-repeat: no-repeat!important;
@@ -835,6 +839,7 @@ textarea {
 
 .team-thumbnail {
     aspect-ratio: auto!important;
+    height: auto;
 }
 .section.about-values-section {
   padding-block: 40px;
@@ -1609,6 +1614,8 @@ background: linear-gradient(90deg, rgba(252, 107, 87, 1) 0%, rgba(19, 168, 158, 
 .well-explore h2 {
   display: inline-block;
   width: fit-content;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 
   background: linear-gradient(
     90deg,
@@ -1620,6 +1627,12 @@ background: linear-gradient(90deg, rgba(252, 107, 87, 1) 0%, rgba(19, 168, 158, 
   background-clip: text;
   color: transparent;
   -webkit-text-fill-color: transparent;
+}
+
+@media (max-width: 370px) {
+  .well-explore #well-explore {
+    font-size: min(34px, calc((100vw - 40px) / 9.7));
+  }
 }
 .benefits-grid {
   display: grid;
@@ -3992,13 +4005,18 @@ section.section > [data-hero-slider] {
   .privacy-section { padding: 55px 0 70px; }
   .privacy-content article { padding: 28px 0; }
   .privacy-content h2 { font-size: 25px; }
-  .privacy-page .nav-menu-wrapper.privacy-menu-open { display: block !important; transform: translateX(0) !important; }
 }
 .contact-three-column-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
 }
 
 @media (max-width: 991px) {
+  .privacy-page .nav-menu-wrapper.privacy-menu-open {
+    display: block !important;
+    top: 0 !important;
+    transform: translateX(0) !important;
+  }
+
   .contact-three-column-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
@@ -4114,4 +4132,8 @@ section.section > [data-hero-slider] {
     gap: 12px;
     margin-bottom: 20px;
   }
+}
+body:has(.brochure-viewer.is-expanded) .navbar {
+  visibility: hidden;
+  pointer-events: none;
 }

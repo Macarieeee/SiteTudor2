@@ -1405,14 +1405,14 @@
                       a = e("<img>")
                         .attr(
                           "src",
-                          "https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-icon-d2.89e12c322e.svg"
+                          "assets/vendor/webflow/media/webflow-badge-icon-d2.89e12c322e.svg"
                         )
                         .attr("alt", "")
                         .css({ marginRight: "4px", width: "26px" }),
                       n = e("<img>")
                         .attr(
                           "src",
-                          "https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-text-d2.c82cec3b78.svg"
+                          "assets/vendor/webflow/media/webflow-badge-text-d2.c82cec3b78.svg"
                         )
                         .attr("alt", "Made in Webflow");
                     return t.append(a, n), t[0];
@@ -1437,116 +1437,10 @@
     },
     322: function (e, t, a) {
       "use strict";
-      var n = a(3949);
-      n.define(
-        "edit",
-        (e.exports = function (e, t, a) {
-          if (
-            ((a = a || {}),
-            (n.env("test") || n.env("frame")) &&
-              !a.fixture &&
-              !(function () {
-                try {
-                  return !!(window.top.__Cypress__ || window.PLAYWRIGHT_TEST);
-                } catch (e) {
-                  return !1;
-                }
-              })())
-          )
-            return { exit: 1 };
-          var i,
-            o = e(window),
-            d = e(document.documentElement),
-            r = document.location,
-            l = "hashchange",
-            c =
-              a.load ||
-              function () {
-                (i = !0),
-                  (window.WebflowEditor = !0),
-                  o.off(l, u),
-                  (function (e) {
-                    var t = window.document.createElement("iframe");
-                    (t.src =
-                      "https://webflow.com/site/third-party-cookie-check.html"),
-                      (t.style.display = "none"),
-                      (t.sandbox = "allow-scripts allow-same-origin");
-                    var a = function (n) {
-                      "WF_third_party_cookies_unsupported" === n.data
-                        ? (g(t, a), e(!1))
-                        : "WF_third_party_cookies_supported" === n.data &&
-                          (g(t, a), e(!0));
-                    };
-                    (t.onerror = function () {
-                      g(t, a), e(!1);
-                    }),
-                      window.addEventListener("message", a, !1),
-                      window.document.body.appendChild(t);
-                  })(function (t) {
-                    e.ajax({
-                      url: p("https://editor-api.webflow.com/api/editor/view"),
-                      data: { siteId: d.attr("data-wf-site") },
-                      xhrFields: { withCredentials: !0 },
-                      dataType: "json",
-                      crossDomain: !0,
-                      success: (function (t) {
-                        return function (a) {
-                          if (!a) {
-                            console.error("Could not load editor data");
-                            return;
-                          }
-                          (a.thirdPartyCookiesSupported = t),
-                            (function (t, a) {
-                              e.ajax({
-                                type: "GET",
-                                url: t,
-                                dataType: "script",
-                                cache: !0,
-                              }).then(a, f);
-                            })(
-                              (function (e) {
-                                return e.indexOf("//") >= 0
-                                  ? e
-                                  : p("https://editor-api.webflow.com" + e);
-                              })(a.scriptPath),
-                              function () {
-                                window.WebflowEditor(a);
-                              }
-                            );
-                        };
-                      })(t),
-                    });
-                  });
-              },
-            s = !1;
-          try {
-            s =
-              localStorage &&
-              localStorage.getItem &&
-              localStorage.getItem("WebflowEditor");
-          } catch (e) {}
-          function u() {
-            if (!i) /\?edit/.test(r.hash) && c();
-          }
-          s
-            ? c()
-            : r.search
-            ? (/[?&](edit)(?:[=&?]|$)/.test(r.search) ||
-                /\?edit$/.test(r.href)) &&
-              c()
-            : o.on(l, u).triggerHandler(l);
-          function f(e, t, a) {
-            throw (console.error("Could not load editor script: " + t), a);
-          }
-          function p(e) {
-            return e.replace(/([^:])\/\//g, "$1/");
-          }
-          function g(e, t) {
-            window.removeEventListener("message", t, !1), e.remove();
-          }
-          return {};
-        })
-      );
+      // The public standalone site has no Webflow Designer session.
+      a(3949).define("edit", (e.exports = function () {
+        return { exit: 1 };
+      }));
     },
     2338: function (e, t, a) {
       "use strict";

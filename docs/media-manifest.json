@@ -1,0 +1,5222 @@
+{
+  "images": [
+    {
+      "original": "assets/1. Camelia Kostov - Business Events Coordinator2.jpg",
+      "fallback": "assets/optimized/1-camelia-kostov-business-events-coordinator2-b6de9eba-2048.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/1-camelia-kostov-business-events-coordinator2-b6de9eba-640.webp",
+          "width": 640,
+          "ssim": 0.98607,
+          "bytes": 35472
+        },
+        {
+          "src": "assets/optimized/1-camelia-kostov-business-events-coordinator2-b6de9eba-1280.webp",
+          "width": 1280,
+          "ssim": 0.99151,
+          "bytes": 146706
+        },
+        {
+          "src": "assets/optimized/1-camelia-kostov-business-events-coordinator2-b6de9eba-2048.webp",
+          "width": 2048,
+          "ssim": 0.99448,
+          "bytes": 440346
+        }
+      ],
+      "width": 4303,
+      "height": 4919,
+      "display": [
+        {
+          "page": "about.html",
+          "viewport": 375,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 768,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1440,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1920,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 2148398,
+      "hero": false,
+      "afterBytes": 440346
+    },
+    {
+      "original": "assets/1. Liliana Tone - Senior Business Travel Consultant.jpg",
+      "fallback": "assets/optimized/1-liliana-tone-senior-business-travel-consultant-cf4975ea-2048.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/1-liliana-tone-senior-business-travel-consultant-cf4975ea-640.webp",
+          "width": 640,
+          "ssim": 0.98446,
+          "bytes": 45970
+        },
+        {
+          "src": "assets/optimized/1-liliana-tone-senior-business-travel-consultant-cf4975ea-1280.webp",
+          "width": 1280,
+          "ssim": 0.99115,
+          "bytes": 181406
+        },
+        {
+          "src": "assets/optimized/1-liliana-tone-senior-business-travel-consultant-cf4975ea-2048.webp",
+          "width": 2048,
+          "ssim": 0.99389,
+          "bytes": 437464
+        }
+      ],
+      "width": 4437,
+      "height": 4922,
+      "display": [
+        {
+          "page": "about.html",
+          "viewport": 375,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 768,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1440,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1920,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 2288507,
+      "hero": false,
+      "afterBytes": 437464
+    },
+    {
+      "original": "assets/1. Mirela Hostina - General manager.jpg",
+      "fallback": "assets/optimized/1-mirela-hostina-general-manager-a67eb914-2048.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/1-mirela-hostina-general-manager-a67eb914-640.webp",
+          "width": 640,
+          "ssim": 0.98074,
+          "bytes": 35640
+        },
+        {
+          "src": "assets/optimized/1-mirela-hostina-general-manager-a67eb914-1280.webp",
+          "width": 1280,
+          "ssim": 0.98804,
+          "bytes": 161936
+        },
+        {
+          "src": "assets/optimized/1-mirela-hostina-general-manager-a67eb914-2048.webp",
+          "width": 2048,
+          "ssim": 0.99295,
+          "bytes": 496692
+        }
+      ],
+      "width": 4376,
+      "height": 5087,
+      "display": [
+        {
+          "page": "about.html",
+          "viewport": 375,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 768,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1440,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1920,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 2684347,
+      "hero": false,
+      "afterBytes": 496692
+    },
+    {
+      "original": "assets/1. Oana Varvaroi-Pintilie - Key Account Manager.jpg",
+      "fallback": "assets/optimized/1-oana-varvaroi-pintilie-key-account-manager-27090435-2048.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/1-oana-varvaroi-pintilie-key-account-manager-27090435-640.webp",
+          "width": 640,
+          "ssim": 0.97987,
+          "bytes": 61228
+        },
+        {
+          "src": "assets/optimized/1-oana-varvaroi-pintilie-key-account-manager-27090435-1280.webp",
+          "width": 1280,
+          "ssim": 0.9909,
+          "bytes": 312552
+        },
+        {
+          "src": "assets/optimized/1-oana-varvaroi-pintilie-key-account-manager-27090435-2048.webp",
+          "width": 2048,
+          "ssim": 0.99508,
+          "bytes": 791168
+        }
+      ],
+      "width": 3645,
+      "height": 4395,
+      "display": [
+        {
+          "page": "about.html",
+          "viewport": 375,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 768,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1440,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1920,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 2440242,
+      "hero": false,
+      "afterBytes": 791168
+    },
+    {
+      "original": "assets/1. Raluca Stefania Vilcu - Senior Business Travel Consultant.jpg",
+      "fallback": "assets/optimized/1-raluca-stefania-vilcu-senior-business-travel-consultant-4e5c064a-853.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/1-raluca-stefania-vilcu-senior-business-travel-consultant-4e5c064a-640.webp",
+          "width": 640,
+          "ssim": 0.9848,
+          "bytes": 44778
+        },
+        {
+          "src": "assets/optimized/1-raluca-stefania-vilcu-senior-business-travel-consultant-4e5c064a-853.webp",
+          "width": 853,
+          "ssim": 0.99024,
+          "bytes": 85244
+        }
+      ],
+      "width": 853,
+      "height": 1012,
+      "display": [
+        {
+          "page": "about.html",
+          "viewport": 375,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 768,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1440,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1920,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 119967,
+      "hero": false,
+      "afterBytes": 85244
+    },
+    {
+      "original": "assets/1. Sabina Nuta - Marketing and Sales Assistant.jpg",
+      "fallback": "assets/optimized/1-sabina-nuta-marketing-and-sales-assistant-fe9d7333-853.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/1-sabina-nuta-marketing-and-sales-assistant-fe9d7333-640.webp",
+          "width": 640,
+          "ssim": 0.98458,
+          "bytes": 38066
+        },
+        {
+          "src": "assets/optimized/1-sabina-nuta-marketing-and-sales-assistant-fe9d7333-853.webp",
+          "width": 853,
+          "ssim": 0.98901,
+          "bytes": 66876
+        }
+      ],
+      "width": 853,
+      "height": 1000,
+      "display": [
+        {
+          "page": "about.html",
+          "viewport": 375,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 768,
+          "width": 272,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1440,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1920,
+          "width": 323,
+          "height": 0,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 105895,
+      "hero": false,
+      "afterBytes": 66876
+    },
+    {
+      "original": "assets/AB0A9352.jpg",
+      "fallback": "assets/optimized/ab0a9352-a9fda31a-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/ab0a9352-a9fda31a-640.webp",
+          "width": 640,
+          "ssim": 0.99193,
+          "bytes": 92410
+        },
+        {
+          "src": "assets/optimized/ab0a9352-a9fda31a-1280.webp",
+          "width": 1280,
+          "ssim": 0.99599,
+          "bytes": 327390
+        },
+        {
+          "src": "assets/optimized/ab0a9352-a9fda31a-2560.webp",
+          "width": 2560,
+          "ssim": 0.9977,
+          "bytes": 1179516
+        }
+      ],
+      "width": 4200,
+      "height": 2800,
+      "display": [
+        {
+          "page": "incentives.html",
+          "viewport": 375,
+          "width": 390,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 768,
+          "width": 799,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 1440,
+          "width": 1498,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 1920,
+          "width": 1997,
+          "height": 936,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 10493876,
+      "hero": true,
+      "afterBytes": 1179516
+    },
+    {
+      "original": "assets/ABExperience-Slider1.webp",
+      "fallback": "assets/optimized/abexperience-slider1-449546b8-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/abexperience-slider1-449546b8-640.webp",
+          "width": 640,
+          "ssim": 0.98778,
+          "bytes": 38392
+        },
+        {
+          "src": "assets/optimized/abexperience-slider1-449546b8-1280.webp",
+          "width": 1280,
+          "ssim": 0.99321,
+          "bytes": 100614
+        },
+        {
+          "src": "assets/optimized/abexperience-slider1-449546b8-2560.webp",
+          "width": 2560,
+          "ssim": 0.99664,
+          "bytes": 266242
+        }
+      ],
+      "width": 5000,
+      "height": 3337,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 375,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 768,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 1440,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 1920,
+          "height": 900,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 524898,
+      "hero": true,
+      "afterBytes": 266242
+    },
+    {
+      "original": "assets/ABExperience-Slider2.webp",
+      "fallback": "assets/optimized/abexperience-slider2-44b25043-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/abexperience-slider2-44b25043-640.webp",
+          "width": 640,
+          "ssim": 0.9912,
+          "bytes": 76494
+        },
+        {
+          "src": "assets/optimized/abexperience-slider2-44b25043-1280.webp",
+          "width": 1280,
+          "ssim": 0.99616,
+          "bytes": 282768
+        },
+        {
+          "src": "assets/optimized/abexperience-slider2-44b25043-2560.webp",
+          "width": 2560,
+          "ssim": 0.99816,
+          "bytes": 997130
+        }
+      ],
+      "width": 5240,
+      "height": 2944,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 390,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 799,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 1498,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 1997,
+          "height": 936,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 2312008,
+      "hero": true,
+      "afterBytes": 997130
+    },
+    {
+      "original": "assets/ABExperience-Slider3.webp",
+      "fallback": "assets/optimized/abexperience-slider3-99dd3603-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/abexperience-slider3-99dd3603-640.webp",
+          "width": 640,
+          "ssim": 0.99194,
+          "bytes": 96588
+        },
+        {
+          "src": "assets/optimized/abexperience-slider3-99dd3603-1280.webp",
+          "width": 1280,
+          "ssim": 0.99659,
+          "bytes": 300192
+        },
+        {
+          "src": "assets/optimized/abexperience-slider3-99dd3603-2560.webp",
+          "width": 2560,
+          "ssim": 0.99855,
+          "bytes": 959668
+        }
+      ],
+      "width": 3000,
+      "height": 2000,
+      "display": [],
+      "beforeBytes": 1108258,
+      "hero": true,
+      "afterBytes": 959668
+    },
+    {
+      "original": "assets/about-us-poster.jpg",
+      "fallback": "assets/optimized/about-us-poster-cef8c2bd-1920.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/about-us-poster-cef8c2bd-640.webp",
+          "width": 640,
+          "ssim": 0.98948,
+          "bytes": 18004
+        },
+        {
+          "src": "assets/optimized/about-us-poster-cef8c2bd-1280.webp",
+          "width": 1280,
+          "ssim": 0.99351,
+          "bytes": 37670
+        },
+        {
+          "src": "assets/optimized/about-us-poster-cef8c2bd-1920.webp",
+          "width": 1920,
+          "ssim": 0.99573,
+          "bytes": 61826
+        }
+      ],
+      "width": 1920,
+      "height": 818,
+      "display": [],
+      "beforeBytes": 73784,
+      "hero": false,
+      "afterBytes": 61826
+    },
+    {
+      "original": "assets/aLeisure slider 1.webp",
+      "fallback": "assets/optimized/aleisure-slider-1-c3bf08ae-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/aleisure-slider-1-c3bf08ae-640.webp",
+          "width": 640,
+          "ssim": 0.9933,
+          "bytes": 182986
+        },
+        {
+          "src": "assets/optimized/aleisure-slider-1-c3bf08ae-1280.webp",
+          "width": 1280,
+          "ssim": 0.99747,
+          "bytes": 584920
+        },
+        {
+          "src": "assets/optimized/aleisure-slider-1-c3bf08ae-2560.webp",
+          "width": 2560,
+          "ssim": 0.99849,
+          "bytes": 1575178
+        }
+      ],
+      "width": 4160,
+      "height": 5383,
+      "display": [
+        {
+          "page": "leisure.html",
+          "viewport": 375,
+          "width": 383,
+          "height": 918,
+          "aboveFold": true
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 768,
+          "width": 783,
+          "height": 918,
+          "aboveFold": true
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1440,
+          "width": 1469,
+          "height": 918,
+          "aboveFold": true
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1920,
+          "width": 1958,
+          "height": 918,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 2669380,
+      "hero": true,
+      "afterBytes": 1575178
+    },
+    {
+      "original": "assets/aLeisure Slider 2.webp",
+      "fallback": "assets/optimized/aleisure-slider-2-a394ef11-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/aleisure-slider-2-a394ef11-640.webp",
+          "width": 640,
+          "ssim": 0.99264,
+          "bytes": 202636
+        },
+        {
+          "src": "assets/optimized/aleisure-slider-2-a394ef11-1280.webp",
+          "width": 1280,
+          "ssim": 0.99733,
+          "bytes": 796718
+        },
+        {
+          "src": "assets/optimized/aleisure-slider-2-a394ef11-2560.webp",
+          "width": 2560,
+          "ssim": 0.99832,
+          "bytes": 2762768
+        }
+      ],
+      "width": 3024,
+      "height": 3780,
+      "display": [
+        {
+          "page": "leisure.html",
+          "viewport": 375,
+          "width": 398,
+          "height": 955,
+          "aboveFold": true
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 768,
+          "width": 815,
+          "height": 955,
+          "aboveFold": true
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1440,
+          "width": 1528,
+          "height": 955,
+          "aboveFold": true
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1920,
+          "width": 2037,
+          "height": 955,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 3072900,
+      "hero": true,
+      "afterBytes": 2762768
+    },
+    {
+      "original": "assets/aLeisure Slider 3.webp",
+      "fallback": "assets/optimized/aleisure-slider-3-dc1a9531-2481.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/aleisure-slider-3-dc1a9531-640.webp",
+          "width": 640,
+          "ssim": 0.98376,
+          "bytes": 77578
+        },
+        {
+          "src": "assets/optimized/aleisure-slider-3-dc1a9531-1280.webp",
+          "width": 1280,
+          "ssim": 0.9936,
+          "bytes": 276620
+        },
+        {
+          "src": "assets/optimized/aleisure-slider-3-dc1a9531-2481.webp",
+          "width": 2481,
+          "ssim": 1.0,
+          "bytes": 602788
+        }
+      ],
+      "width": 2481,
+      "height": 1653,
+      "display": [],
+      "beforeBytes": 602788,
+      "hero": true,
+      "afterBytes": 602788
+    },
+    {
+      "original": "assets/asigurari-calatorie.webp",
+      "fallback": "assets/optimized/asigurari-calatorie-b414d001-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/asigurari-calatorie-b414d001-640.webp",
+          "width": 640,
+          "ssim": 0.98588,
+          "bytes": 40486
+        },
+        {
+          "src": "assets/optimized/asigurari-calatorie-b414d001-960.webp",
+          "width": 960,
+          "ssim": 0.9884,
+          "bytes": 73266
+        }
+      ],
+      "width": 6720,
+      "height": 4480,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 271,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 300,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 304,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 289,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 2948334,
+      "hero": false,
+      "afterBytes": 73266
+    },
+    {
+      "original": "assets/banner home-43.jpg",
+      "fallback": "assets/optimized/banner-home-43-2b0154c7-798.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/banner-home-43-2b0154c7-640.webp",
+          "width": 640,
+          "ssim": 0.9751,
+          "bytes": 47220
+        },
+        {
+          "src": "assets/optimized/banner-home-43-2b0154c7-798.webp",
+          "width": 798,
+          "ssim": 0.98062,
+          "bytes": 78164
+        }
+      ],
+      "width": 798,
+      "height": 438,
+      "display": [
+        {
+          "page": "businessevents.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 370,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 370,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 370,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 370,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 293491,
+      "hero": false,
+      "afterBytes": 78164
+    },
+    {
+      "original": "assets/bleisure.webp",
+      "fallback": "assets/optimized/bleisure-66efc8dc-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/bleisure-66efc8dc-640.webp",
+          "width": 640,
+          "ssim": 0.99253,
+          "bytes": 104876
+        },
+        {
+          "src": "assets/optimized/bleisure-66efc8dc-960.webp",
+          "width": 960,
+          "ssim": 0.9952,
+          "bytes": 208532
+        }
+      ],
+      "width": 4372,
+      "height": 2910,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 296,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 326,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 334,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 324,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 1829072,
+      "hero": false,
+      "afterBytes": 208532
+    },
+    {
+      "original": "assets/Brosura1.webp",
+      "fallback": "assets/optimized/brosura1-5164a6ab-1448.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/brosura1-5164a6ab-640.webp",
+          "width": 640,
+          "ssim": 0.98995,
+          "bytes": 72248
+        },
+        {
+          "src": "assets/optimized/brosura1-5164a6ab-1448.webp",
+          "width": 1448,
+          "ssim": 1.0,
+          "bytes": 233800
+        }
+      ],
+      "width": 1448,
+      "height": 1086,
+      "display": [
+        {
+          "page": "leisure.html",
+          "viewport": 375,
+          "width": 243,
+          "height": 354,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 768,
+          "width": 541,
+          "height": 530,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1440,
+          "width": 686,
+          "height": 470,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1920,
+          "width": 686,
+          "height": 470,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 233800,
+      "hero": true,
+      "afterBytes": 233800
+    },
+    {
+      "original": "assets/Brosura2.webp",
+      "fallback": "assets/optimized/brosura2-ab76f771-1448.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/brosura2-ab76f771-640.webp",
+          "width": 640,
+          "ssim": 0.99135,
+          "bytes": 70060
+        },
+        {
+          "src": "assets/optimized/brosura2-ab76f771-1448.webp",
+          "width": 1448,
+          "ssim": 1.0,
+          "bytes": 233028
+        }
+      ],
+      "width": 1448,
+      "height": 1086,
+      "display": [],
+      "beforeBytes": 233028,
+      "hero": true,
+      "afterBytes": 233028
+    },
+    {
+      "original": "assets/Brosura3.webp",
+      "fallback": "assets/optimized/brosura3-1a0e839d-1448.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/brosura3-1a0e839d-640.webp",
+          "width": 640,
+          "ssim": 0.9899,
+          "bytes": 70084
+        },
+        {
+          "src": "assets/optimized/brosura3-1a0e839d-1448.webp",
+          "width": 1448,
+          "ssim": 1.0,
+          "bytes": 229070
+        }
+      ],
+      "width": 1448,
+      "height": 1086,
+      "display": [],
+      "beforeBytes": 229070,
+      "hero": true,
+      "afterBytes": 229070
+    },
+    {
+      "original": "assets/Brosura4.webp",
+      "fallback": "assets/optimized/brosura4-2d9c677f-1448.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/brosura4-2d9c677f-640.webp",
+          "width": 640,
+          "ssim": 0.99137,
+          "bytes": 69558
+        },
+        {
+          "src": "assets/optimized/brosura4-2d9c677f-1448.webp",
+          "width": 1448,
+          "ssim": 1.0,
+          "bytes": 216310
+        }
+      ],
+      "width": 1448,
+      "height": 1086,
+      "display": [],
+      "beforeBytes": 216310,
+      "hero": true,
+      "afterBytes": 216310
+    },
+    {
+      "original": "assets/Brosura5.webp",
+      "fallback": "assets/optimized/brosura5-5fdeadea-1448.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/brosura5-5fdeadea-640.webp",
+          "width": 640,
+          "ssim": 0.99195,
+          "bytes": 69634
+        },
+        {
+          "src": "assets/optimized/brosura5-5fdeadea-1448.webp",
+          "width": 1448,
+          "ssim": 1.0,
+          "bytes": 220202
+        }
+      ],
+      "width": 1448,
+      "height": 1086,
+      "display": [],
+      "beforeBytes": 220202,
+      "hero": true,
+      "afterBytes": 220202
+    },
+    {
+      "original": "assets/Brosura6.webp",
+      "fallback": "assets/optimized/brosura6-0e8b07fb-1448.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/brosura6-0e8b07fb-640.webp",
+          "width": 640,
+          "ssim": 0.99014,
+          "bytes": 75688
+        },
+        {
+          "src": "assets/optimized/brosura6-0e8b07fb-1448.webp",
+          "width": 1448,
+          "ssim": 1.0,
+          "bytes": 263586
+        }
+      ],
+      "width": 1448,
+      "height": 1086,
+      "display": [],
+      "beforeBytes": 263586,
+      "hero": true,
+      "afterBytes": 263586
+    },
+    {
+      "original": "assets/Brosura7.webp",
+      "fallback": "assets/optimized/brosura7-bb98c85d-1448.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/brosura7-bb98c85d-640.webp",
+          "width": 640,
+          "ssim": 0.99426,
+          "bytes": 71608
+        },
+        {
+          "src": "assets/optimized/brosura7-bb98c85d-1448.webp",
+          "width": 1448,
+          "ssim": 1.0,
+          "bytes": 238136
+        }
+      ],
+      "width": 1448,
+      "height": 1086,
+      "display": [],
+      "beforeBytes": 238136,
+      "hero": true,
+      "afterBytes": 238136
+    },
+    {
+      "original": "assets/Brosura8.webp",
+      "fallback": "assets/optimized/brosura8-4732934f-1448.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/brosura8-4732934f-640.webp",
+          "width": 640,
+          "ssim": 0.98787,
+          "bytes": 73886
+        },
+        {
+          "src": "assets/optimized/brosura8-4732934f-1448.webp",
+          "width": 1448,
+          "ssim": 1.0,
+          "bytes": 254250
+        }
+      ],
+      "width": 1448,
+      "height": 1086,
+      "display": [],
+      "beforeBytes": 254250,
+      "hero": true,
+      "afterBytes": 254250
+    },
+    {
+      "original": "assets/Brosura9.webp",
+      "fallback": "assets/optimized/brosura9-5f507ef4-1448.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/brosura9-5f507ef4-640.webp",
+          "width": 640,
+          "ssim": 0.9894,
+          "bytes": 69012
+        },
+        {
+          "src": "assets/optimized/brosura9-5f507ef4-1448.webp",
+          "width": 1448,
+          "ssim": 1.0,
+          "bytes": 236970
+        }
+      ],
+      "width": 1448,
+      "height": 1086,
+      "display": [],
+      "beforeBytes": 236970,
+      "hero": true,
+      "afterBytes": 236970
+    },
+    {
+      "original": "assets/bun (3)-min.webp",
+      "fallback": "assets/optimized/bun-3-min-70a6a9e8-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/bun-3-min-70a6a9e8-640.webp",
+          "width": 640,
+          "ssim": 0.98916,
+          "bytes": 29424
+        },
+        {
+          "src": "assets/optimized/bun-3-min-70a6a9e8-1280.webp",
+          "width": 1280,
+          "ssim": 0.99238,
+          "bytes": 71602
+        },
+        {
+          "src": "assets/optimized/bun-3-min-70a6a9e8-2560.webp",
+          "width": 2560,
+          "ssim": 0.99632,
+          "bytes": 346914
+        }
+      ],
+      "width": 2880,
+      "height": 1620,
+      "display": [
+        {
+          "page": "index.html",
+          "viewport": 375,
+          "width": 375,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "index.html",
+          "viewport": 768,
+          "width": 768,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "index.html",
+          "viewport": 1440,
+          "width": 1440,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "index.html",
+          "viewport": 1920,
+          "width": 1920,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "leisuretravel.html",
+          "viewport": 375,
+          "width": 375,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "leisuretravel.html",
+          "viewport": 768,
+          "width": 768,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "leisuretravel.html",
+          "viewport": 1440,
+          "width": 1440,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "leisuretravel.html",
+          "viewport": 1920,
+          "width": 1920,
+          "height": 900,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 452730,
+      "hero": true,
+      "afterBytes": 346914
+    },
+    {
+      "original": "assets/bun (4)-min.webp",
+      "fallback": "assets/optimized/bun-4-min-3ef7464b-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/bun-4-min-3ef7464b-640.webp",
+          "width": 640,
+          "ssim": 0.98759,
+          "bytes": 33308
+        },
+        {
+          "src": "assets/optimized/bun-4-min-3ef7464b-1280.webp",
+          "width": 1280,
+          "ssim": 0.9927,
+          "bytes": 114634
+        },
+        {
+          "src": "assets/optimized/bun-4-min-3ef7464b-2560.webp",
+          "width": 2560,
+          "ssim": 0.99702,
+          "bytes": 486046
+        }
+      ],
+      "width": 2880,
+      "height": 1620,
+      "display": [
+        {
+          "page": "index.html",
+          "viewport": 375,
+          "width": 390,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "index.html",
+          "viewport": 768,
+          "width": 799,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "index.html",
+          "viewport": 1440,
+          "width": 1498,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "index.html",
+          "viewport": 1920,
+          "width": 1997,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "leisuretravel.html",
+          "viewport": 375,
+          "width": 390,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "leisuretravel.html",
+          "viewport": 768,
+          "width": 799,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "leisuretravel.html",
+          "viewport": 1440,
+          "width": 1498,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "leisuretravel.html",
+          "viewport": 1920,
+          "width": 1997,
+          "height": 936,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 537532,
+      "hero": true,
+      "afterBytes": 486046
+    },
+    {
+      "original": "assets/bun-min.webp",
+      "fallback": "assets/optimized/bun-min-e9b7cd20-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/bun-min-e9b7cd20-640.webp",
+          "width": 640,
+          "ssim": 0.99043,
+          "bytes": 36006
+        },
+        {
+          "src": "assets/optimized/bun-min-e9b7cd20-1280.webp",
+          "width": 1280,
+          "ssim": 0.99394,
+          "bytes": 85214
+        },
+        {
+          "src": "assets/optimized/bun-min-e9b7cd20-2560.webp",
+          "width": 2560,
+          "ssim": 0.9971,
+          "bytes": 256748
+        }
+      ],
+      "width": 2880,
+      "height": 1620,
+      "display": [],
+      "beforeBytes": 306134,
+      "hero": true,
+      "afterBytes": 256748
+    },
+    {
+      "original": "assets/BusinessEvents2.webp",
+      "fallback": "assets/optimized/businessevents2-bc2f4a38-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/businessevents2-bc2f4a38-640.webp",
+          "width": 640,
+          "ssim": 0.99021,
+          "bytes": 65258
+        },
+        {
+          "src": "assets/optimized/businessevents2-bc2f4a38-1280.webp",
+          "width": 1280,
+          "ssim": 0.99467,
+          "bytes": 179840
+        }
+      ],
+      "width": 2464,
+      "height": 1632,
+      "display": [
+        {
+          "page": "businessevents.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 346420,
+      "hero": false,
+      "afterBytes": 179840
+    },
+    {
+      "original": "assets/BusinessEvents4.webp",
+      "fallback": "assets/optimized/businessevents4-8fbb582b-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/businessevents4-8fbb582b-640.webp",
+          "width": 640,
+          "ssim": 0.98591,
+          "bytes": 54824
+        },
+        {
+          "src": "assets/optimized/businessevents4-8fbb582b-1280.webp",
+          "width": 1280,
+          "ssim": 0.99124,
+          "bytes": 161966
+        }
+      ],
+      "width": 6720,
+      "height": 4480,
+      "display": [
+        {
+          "page": "businessevents.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 2901014,
+      "hero": false,
+      "afterBytes": 161966
+    },
+    {
+      "original": "assets/BusinessTravelManagement-Slider1.webp",
+      "fallback": "assets/optimized/businesstravelmanagement-slider1-26606f39-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/businesstravelmanagement-slider1-26606f39-640.webp",
+          "width": 640,
+          "ssim": 0.99078,
+          "bytes": 47236
+        },
+        {
+          "src": "assets/optimized/businesstravelmanagement-slider1-26606f39-1280.webp",
+          "width": 1280,
+          "ssim": 0.99448,
+          "bytes": 123114
+        },
+        {
+          "src": "assets/optimized/businesstravelmanagement-slider1-26606f39-2560.webp",
+          "width": 2560,
+          "ssim": 0.99713,
+          "bytes": 500664
+        }
+      ],
+      "width": 7360,
+      "height": 4912,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 375,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 768,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 1440,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 1920,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 375,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 768,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 1440,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 1920,
+          "height": 900,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 4231172,
+      "hero": true,
+      "afterBytes": 500664
+    },
+    {
+      "original": "assets/BusinessTravelManagement-Slider2.webp",
+      "fallback": "assets/optimized/businesstravelmanagement-slider2-6e605338-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/businesstravelmanagement-slider2-6e605338-640.webp",
+          "width": 640,
+          "ssim": 0.98712,
+          "bytes": 44644
+        },
+        {
+          "src": "assets/optimized/businesstravelmanagement-slider2-6e605338-1280.webp",
+          "width": 1280,
+          "ssim": 0.99303,
+          "bytes": 146100
+        },
+        {
+          "src": "assets/optimized/businesstravelmanagement-slider2-6e605338-2560.webp",
+          "width": 2560,
+          "ssim": 0.99669,
+          "bytes": 500648
+        }
+      ],
+      "width": 8368,
+      "height": 5584,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 390,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 799,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 1498,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 1997,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 390,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 799,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 1498,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 1997,
+          "height": 936,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 2319248,
+      "hero": true,
+      "afterBytes": 500648
+    },
+    {
+      "original": "assets/BusinessTravelManagement-Slider3.webp",
+      "fallback": "assets/optimized/businesstravelmanagement-slider3-3c736e6d-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/businesstravelmanagement-slider3-3c736e6d-640.webp",
+          "width": 640,
+          "ssim": 0.98904,
+          "bytes": 37532
+        },
+        {
+          "src": "assets/optimized/businesstravelmanagement-slider3-3c736e6d-1280.webp",
+          "width": 1280,
+          "ssim": 0.99387,
+          "bytes": 123236
+        },
+        {
+          "src": "assets/optimized/businesstravelmanagement-slider3-3c736e6d-2560.webp",
+          "width": 2560,
+          "ssim": 0.99641,
+          "bytes": 372120
+        }
+      ],
+      "width": 5359,
+      "height": 3573,
+      "display": [],
+      "beforeBytes": 971746,
+      "hero": true,
+      "afterBytes": 372120
+    },
+    {
+      "original": "assets/cazare-logistica.webp",
+      "fallback": "assets/optimized/cazare-logistica-686d5f06-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/cazare-logistica-686d5f06-640.webp",
+          "width": 640,
+          "ssim": 0.98768,
+          "bytes": 31314
+        },
+        {
+          "src": "assets/optimized/cazare-logistica-686d5f06-960.webp",
+          "width": 960,
+          "ssim": 0.98914,
+          "bytes": 56004
+        }
+      ],
+      "width": 8256,
+      "height": 5504,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 296,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 300,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 304,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 318,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 1728682,
+      "hero": false,
+      "afterBytes": 56004
+    },
+    {
+      "original": "assets/CorporateEvents-Slider1.webp",
+      "fallback": "assets/optimized/corporateevents-slider1-e7f698b5-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/corporateevents-slider1-e7f698b5-640.webp",
+          "width": 640,
+          "ssim": 0.98754,
+          "bytes": 65748
+        },
+        {
+          "src": "assets/optimized/corporateevents-slider1-e7f698b5-1280.webp",
+          "width": 1280,
+          "ssim": 0.9943,
+          "bytes": 213804
+        },
+        {
+          "src": "assets/optimized/corporateevents-slider1-e7f698b5-2560.webp",
+          "width": 2560,
+          "ssim": 0.99753,
+          "bytes": 753698
+        }
+      ],
+      "width": 4895,
+      "height": 3268,
+      "display": [
+        {
+          "page": "businessevents.html",
+          "viewport": 375,
+          "width": 375,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 768,
+          "width": 768,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1440,
+          "width": 1440,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1920,
+          "width": 1920,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "service.html",
+          "viewport": 375,
+          "width": 375,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "service.html",
+          "viewport": 768,
+          "width": 768,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "service.html",
+          "viewport": 1440,
+          "width": 1440,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "service.html",
+          "viewport": 1920,
+          "width": 1920,
+          "height": 900,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 2080652,
+      "hero": true,
+      "afterBytes": 753698
+    },
+    {
+      "original": "assets/CorporateEvents-Slider2.webp",
+      "fallback": "assets/optimized/corporateevents-slider2-c27f59a1-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/corporateevents-slider2-c27f59a1-640.webp",
+          "width": 640,
+          "ssim": 0.99375,
+          "bytes": 14402
+        },
+        {
+          "src": "assets/optimized/corporateevents-slider2-c27f59a1-1280.webp",
+          "width": 1280,
+          "ssim": 0.99743,
+          "bytes": 37426
+        },
+        {
+          "src": "assets/optimized/corporateevents-slider2-c27f59a1-2560.webp",
+          "width": 2560,
+          "ssim": 0.99905,
+          "bytes": 111386
+        }
+      ],
+      "width": 3968,
+      "height": 2645,
+      "display": [
+        {
+          "page": "businessevents.html",
+          "viewport": 375,
+          "width": 390,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 768,
+          "width": 799,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1440,
+          "width": 1498,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1920,
+          "width": 1997,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "service.html",
+          "viewport": 375,
+          "width": 390,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "service.html",
+          "viewport": 768,
+          "width": 799,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "service.html",
+          "viewport": 1440,
+          "width": 1498,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "service.html",
+          "viewport": 1920,
+          "width": 1997,
+          "height": 936,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 245132,
+      "hero": true,
+      "afterBytes": 111386
+    },
+    {
+      "original": "assets/CorporateEvents-Slider3.webp",
+      "fallback": "assets/optimized/corporateevents-slider3-5e3150dd-2077.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/corporateevents-slider3-5e3150dd-640.webp",
+          "width": 640,
+          "ssim": 0.98364,
+          "bytes": 37690
+        },
+        {
+          "src": "assets/optimized/corporateevents-slider3-5e3150dd-1280.webp",
+          "width": 1280,
+          "ssim": 0.99145,
+          "bytes": 107200
+        },
+        {
+          "src": "assets/optimized/corporateevents-slider3-5e3150dd-2077.webp",
+          "width": 2077,
+          "ssim": 1.0,
+          "bytes": 210920
+        }
+      ],
+      "width": 2077,
+      "height": 905,
+      "display": [],
+      "beforeBytes": 210920,
+      "hero": true,
+      "afterBytes": 210920
+    },
+    {
+      "original": "assets/delegatii-speciale.webp",
+      "fallback": "assets/optimized/delegatii-speciale-2c7f5bd6-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/delegatii-speciale-2c7f5bd6-640.webp",
+          "width": 640,
+          "ssim": 0.99122,
+          "bytes": 39922
+        },
+        {
+          "src": "assets/optimized/delegatii-speciale-2c7f5bd6-960.webp",
+          "width": 960,
+          "ssim": 0.99213,
+          "bytes": 64734
+        }
+      ],
+      "width": 6720,
+      "height": 4480,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 323,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 327,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 334,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 324,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 1142084,
+      "hero": false,
+      "afterBytes": 64734
+    },
+    {
+      "original": "assets/DSC01636.JPG",
+      "fallback": "assets/optimized/dsc01636-49c66f41-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/dsc01636-49c66f41-640.webp",
+          "width": 640,
+          "ssim": 0.99168,
+          "bytes": 118258
+        },
+        {
+          "src": "assets/optimized/dsc01636-49c66f41-1280.webp",
+          "width": 1280,
+          "ssim": 0.99712,
+          "bytes": 396170
+        }
+      ],
+      "width": 3835,
+      "height": 2557,
+      "display": [
+        {
+          "page": "teambuilding.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 8213846,
+      "hero": false,
+      "afterBytes": 396170
+    },
+    {
+      "original": "assets/DSC_1707.jpg",
+      "fallback": "assets/optimized/dsc-1707-78f0e711-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/dsc-1707-78f0e711-640.webp",
+          "width": 640,
+          "ssim": 0.99045,
+          "bytes": 87210
+        },
+        {
+          "src": "assets/optimized/dsc-1707-78f0e711-1280.webp",
+          "width": 1280,
+          "ssim": 0.99518,
+          "bytes": 236086
+        }
+      ],
+      "width": 4500,
+      "height": 3004,
+      "display": [
+        {
+          "page": "businessevents.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 8546549,
+      "hero": false,
+      "afterBytes": 236086
+    },
+    {
+      "original": "assets/evenimente-speciale.webp",
+      "fallback": "assets/optimized/evenimente-speciale-7803fad3-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/evenimente-speciale-7803fad3-640.webp",
+          "width": 640,
+          "ssim": 0.98434,
+          "bytes": 41674
+        },
+        {
+          "src": "assets/optimized/evenimente-speciale-7803fad3-960.webp",
+          "width": 960,
+          "ssim": 0.98689,
+          "bytes": 77552
+        }
+      ],
+      "width": 6720,
+      "height": 4480,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 323,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 327,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 334,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 324,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 1762560,
+      "hero": false,
+      "afterBytes": 77552
+    },
+    {
+      "original": "assets/Explore Balance Focus Yoga.webp",
+      "fallback": "assets/optimized/explore-balance-focus-yoga-f0c95435-800.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/explore-balance-focus-yoga-f0c95435-640.webp",
+          "width": 640,
+          "ssim": 0.9856,
+          "bytes": 71842
+        },
+        {
+          "src": "assets/optimized/explore-balance-focus-yoga-f0c95435-800.webp",
+          "width": 800,
+          "ssim": 1.0,
+          "bytes": 83872
+        }
+      ],
+      "width": 800,
+      "height": 533,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 335,
+          "height": 160,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 344,
+          "height": 200,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 360,
+          "height": 200,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 360,
+          "height": 200,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 375,
+          "width": 320,
+          "height": 213,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 768,
+          "width": 669,
+          "height": 346,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 1440,
+          "width": 493,
+          "height": 532,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 1920,
+          "width": 676,
+          "height": 532,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 375,
+          "width": 315,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 768,
+          "width": 657,
+          "height": 340,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 1440,
+          "width": 490,
+          "height": 529,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 1920,
+          "width": 676,
+          "height": 532,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 83872,
+      "hero": false,
+      "afterBytes": 83872
+    },
+    {
+      "original": "assets/Explore Connect Moments picnic la birou.webp",
+      "fallback": "assets/optimized/explore-connect-moments-picnic-la-birou-b05c145e-640.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/explore-connect-moments-picnic-la-birou-b05c145e-640.webp",
+          "width": 640,
+          "ssim": 0.99494,
+          "bytes": 245560
+        }
+      ],
+      "width": 800,
+      "height": 1199,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 335,
+          "height": 160,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 344,
+          "height": 200,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 360,
+          "height": 200,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 360,
+          "height": 200,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 260602,
+      "hero": false,
+      "afterBytes": 245560
+    },
+    {
+      "original": "assets/Explore leader.webp",
+      "fallback": "assets/optimized/explore-leader-d8db77ea-2048.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/explore-leader-d8db77ea-640.webp",
+          "width": 640,
+          "ssim": 0.98589,
+          "bytes": 35848
+        },
+        {
+          "src": "assets/optimized/explore-leader-d8db77ea-1280.webp",
+          "width": 1280,
+          "ssim": 0.99182,
+          "bytes": 95664
+        },
+        {
+          "src": "assets/optimized/explore-leader-d8db77ea-2048.webp",
+          "width": 2048,
+          "ssim": 0.99279,
+          "bytes": 128412
+        }
+      ],
+      "width": 2500,
+      "height": 1667,
+      "display": [],
+      "beforeBytes": 159552,
+      "hero": false,
+      "afterBytes": 128412
+    },
+    {
+      "original": "assets/Explore Nature vitality hiking.webp",
+      "fallback": "assets/optimized/explore-nature-vitality-hiking-1a7281e9-800.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/explore-nature-vitality-hiking-1a7281e9-640.webp",
+          "width": 640,
+          "ssim": 0.98604,
+          "bytes": 91534
+        },
+        {
+          "src": "assets/optimized/explore-nature-vitality-hiking-1a7281e9-800.webp",
+          "width": 800,
+          "ssim": 1.0,
+          "bytes": 110646
+        }
+      ],
+      "width": 800,
+      "height": 533,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 335,
+          "height": 190,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 190,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 460,
+          "height": 220,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 460,
+          "height": 220,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 110646,
+      "hero": false,
+      "afterBytes": 110646
+    },
+    {
+      "original": "assets/Explore Soul Retreats glamping 2.webp",
+      "fallback": "assets/optimized/explore-soul-retreats-glamping-2-21a569ca-800.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/explore-soul-retreats-glamping-2-21a569ca-640.webp",
+          "width": 640,
+          "ssim": 0.98412,
+          "bytes": 79520
+        },
+        {
+          "src": "assets/optimized/explore-soul-retreats-glamping-2-21a569ca-800.webp",
+          "width": 800,
+          "ssim": 1.0,
+          "bytes": 96204
+        }
+      ],
+      "width": 800,
+      "height": 544,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 335,
+          "height": 190,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 190,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 460,
+          "height": 220,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 460,
+          "height": 220,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 96204,
+      "hero": false,
+      "afterBytes": 96204
+    },
+    {
+      "original": "assets/Explore traditii.webp",
+      "fallback": "assets/optimized/explore-traditii-ae971ad0-800.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/explore-traditii-ae971ad0-640.webp",
+          "width": 640,
+          "ssim": 0.98761,
+          "bytes": 75384
+        },
+        {
+          "src": "assets/optimized/explore-traditii-ae971ad0-800.webp",
+          "width": 800,
+          "ssim": 1.0,
+          "bytes": 89314
+        }
+      ],
+      "width": 800,
+      "height": 533,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 335,
+          "height": 190,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 190,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 460,
+          "height": 220,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 460,
+          "height": 220,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 89314,
+      "hero": false,
+      "afterBytes": 89314
+    },
+    {
+      "original": "assets/horizontal-shot-of-a-multi-generational-family-jum-2026-01-11-08-44-36-utc.webp",
+      "fallback": "assets/optimized/horizontal-shot-of-a-multi-generational-family-jum-2026-01-11-08-e14d706e-640.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/horizontal-shot-of-a-multi-generational-family-jum-2026-01-11-08-e14d706e-640.webp",
+          "width": 640,
+          "ssim": 0.98294,
+          "bytes": 56952
+        }
+      ],
+      "width": 800,
+      "height": 533,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 335,
+          "height": 160,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 344,
+          "height": 200,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 360,
+          "height": 200,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 360,
+          "height": 200,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 71350,
+      "hero": false,
+      "afterBytes": 56952
+    },
+    {
+      "original": "assets/IMG2764.jpg",
+      "fallback": "assets/optimized/img2764-88229ed4-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/img2764-88229ed4-640.webp",
+          "width": 640,
+          "ssim": 0.99244,
+          "bytes": 159616
+        },
+        {
+          "src": "assets/optimized/img2764-88229ed4-1280.webp",
+          "width": 1280,
+          "ssim": 0.99704,
+          "bytes": 513636
+        }
+      ],
+      "width": 2250,
+      "height": 3000,
+      "display": [
+        {
+          "page": "incentives.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 2212986,
+      "hero": false,
+      "afterBytes": 513636
+    },
+    {
+      "original": "assets/IMG_0210.jpeg",
+      "fallback": "assets/optimized/img-0210-a770e61d-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/img-0210-a770e61d-640.webp",
+          "width": 640,
+          "ssim": 0.98949,
+          "bytes": 121180
+        },
+        {
+          "src": "assets/optimized/img-0210-a770e61d-1280.webp",
+          "width": 1280,
+          "ssim": 0.99455,
+          "bytes": 297584
+        }
+      ],
+      "width": 1512,
+      "height": 2016,
+      "display": [
+        {
+          "page": "teambuilding.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 631237,
+      "hero": false,
+      "afterBytes": 297584
+    },
+    {
+      "original": "assets/IMG_3212.jpeg",
+      "fallback": "assets/optimized/img-3212-b41f59d0-1152.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/img-3212-b41f59d0-640.webp",
+          "width": 640,
+          "ssim": 0.98926,
+          "bytes": 76466
+        },
+        {
+          "src": "assets/optimized/img-3212-b41f59d0-1152.webp",
+          "width": 1152,
+          "ssim": 0.99339,
+          "bytes": 136782
+        }
+      ],
+      "width": 1512,
+      "height": 2016,
+      "display": [
+        {
+          "page": "index.html",
+          "viewport": 375,
+          "width": 320,
+          "height": 224,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 768,
+          "width": 669,
+          "height": 346,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 1440,
+          "width": 493,
+          "height": 532,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 1920,
+          "width": 676,
+          "height": 532,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 375,
+          "width": 315,
+          "height": 220,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 768,
+          "width": 657,
+          "height": 340,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 1440,
+          "width": 490,
+          "height": 529,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 1920,
+          "width": 676,
+          "height": 532,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 389868,
+      "hero": false,
+      "afterBytes": 136782
+    },
+    {
+      "original": "assets/IMG_4186.jpeg",
+      "fallback": "assets/optimized/img-4186-080bd26b-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/img-4186-080bd26b-640.webp",
+          "width": 640,
+          "ssim": 0.9907,
+          "bytes": 54360
+        },
+        {
+          "src": "assets/optimized/img-4186-080bd26b-1280.webp",
+          "width": 1280,
+          "ssim": 0.99386,
+          "bytes": 154118
+        }
+      ],
+      "width": 2519,
+      "height": 2142,
+      "display": [
+        {
+          "page": "businessevents.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 838403,
+      "hero": false,
+      "afterBytes": 154118
+    },
+    {
+      "original": "assets/IMG_4434.jpeg",
+      "fallback": "assets/optimized/img-4434-cc8e9dd2-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/img-4434-cc8e9dd2-640.webp",
+          "width": 640,
+          "ssim": 0.98901,
+          "bytes": 68602
+        },
+        {
+          "src": "assets/optimized/img-4434-cc8e9dd2-1280.webp",
+          "width": 1280,
+          "ssim": 0.9941,
+          "bytes": 223750
+        }
+      ],
+      "width": 2016,
+      "height": 1512,
+      "display": [
+        {
+          "page": "businessevents.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 797771,
+      "hero": false,
+      "afterBytes": 223750
+    },
+    {
+      "original": "assets/Incentive1.webp",
+      "fallback": "assets/optimized/incentive1-45867d4a-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/incentive1-45867d4a-640.webp",
+          "width": 640,
+          "ssim": 0.99155,
+          "bytes": 81990
+        },
+        {
+          "src": "assets/optimized/incentive1-45867d4a-1280.webp",
+          "width": 1280,
+          "ssim": 0.99569,
+          "bytes": 200128
+        }
+      ],
+      "width": 4608,
+      "height": 3456,
+      "display": [
+        {
+          "page": "incentives.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 832124,
+      "hero": false,
+      "afterBytes": 200128
+    },
+    {
+      "original": "assets/Incentive3.webp",
+      "fallback": "assets/optimized/incentive3-5eaac74d-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/incentive3-5eaac74d-640.webp",
+          "width": 640,
+          "ssim": 0.98544,
+          "bytes": 76894
+        },
+        {
+          "src": "assets/optimized/incentive3-5eaac74d-1280.webp",
+          "width": 1280,
+          "ssim": 0.995,
+          "bytes": 244896
+        }
+      ],
+      "width": 4608,
+      "height": 3072,
+      "display": [
+        {
+          "page": "incentives.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 995274,
+      "hero": false,
+      "afterBytes": 244896
+    },
+    {
+      "original": "assets/Incentives-Slider1.webp",
+      "fallback": "assets/optimized/incentives-slider1-fb0b7b84-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/incentives-slider1-fb0b7b84-640.webp",
+          "width": 640,
+          "ssim": 0.99122,
+          "bytes": 99004
+        },
+        {
+          "src": "assets/optimized/incentives-slider1-fb0b7b84-1280.webp",
+          "width": 1280,
+          "ssim": 0.99606,
+          "bytes": 369636
+        },
+        {
+          "src": "assets/optimized/incentives-slider1-fb0b7b84-2560.webp",
+          "width": 2560,
+          "ssim": 0.99826,
+          "bytes": 1530582
+        }
+      ],
+      "width": 6016,
+      "height": 4016,
+      "display": [
+        {
+          "page": "incentives.html",
+          "viewport": 375,
+          "width": 375,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 768,
+          "width": 768,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 1440,
+          "width": 1440,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "incentives.html",
+          "viewport": 1920,
+          "width": 1920,
+          "height": 900,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 9184816,
+      "hero": true,
+      "afterBytes": 1530582
+    },
+    {
+      "original": "assets/intalniri-afaceri.webp",
+      "fallback": "assets/optimized/intalniri-afaceri-c8236da0-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/intalniri-afaceri-c8236da0-640.webp",
+          "width": 640,
+          "ssim": 0.9877,
+          "bytes": 60126
+        },
+        {
+          "src": "assets/optimized/intalniri-afaceri-c8236da0-960.webp",
+          "width": 960,
+          "ssim": 0.99047,
+          "bytes": 110976
+        }
+      ],
+      "width": 4918,
+      "height": 3305,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 323,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 327,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 334,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 324,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 1903426,
+      "hero": false,
+      "afterBytes": 110976
+    },
+    {
+      "original": "assets/localizare.webp",
+      "fallback": "assets/optimized/localizare-618cde0f-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/localizare-618cde0f-640.webp",
+          "width": 640,
+          "ssim": 0.9875,
+          "bytes": 53304
+        },
+        {
+          "src": "assets/optimized/localizare-618cde0f-960.webp",
+          "width": 960,
+          "ssim": 0.99082,
+          "bytes": 97586
+        }
+      ],
+      "width": 6000,
+      "height": 4000,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 296,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 326,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 334,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 324,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 1128300,
+      "hero": false,
+      "afterBytes": 97586
+    },
+    {
+      "original": "assets/Marketing&PR-Hero.jpg",
+      "fallback": "assets/optimized/marketing-pr-hero-d2f15043-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/marketing-pr-hero-d2f15043-640.webp",
+          "width": 640,
+          "ssim": 0.99124,
+          "bytes": 51278
+        },
+        {
+          "src": "assets/optimized/marketing-pr-hero-d2f15043-1280.webp",
+          "width": 1280,
+          "ssim": 0.9948,
+          "bytes": 119458
+        }
+      ],
+      "width": 3213,
+      "height": 2832,
+      "display": [
+        {
+          "page": "marketing&pr.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 871896,
+      "hero": false,
+      "afterBytes": 119458
+    },
+    {
+      "original": "assets/Marketing&PR-Slider1.jpg",
+      "fallback": "assets/optimized/marketing-pr-slider1-b618afd9-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/marketing-pr-slider1-b618afd9-640.webp",
+          "width": 640,
+          "ssim": 0.98189,
+          "bytes": 26824
+        },
+        {
+          "src": "assets/optimized/marketing-pr-slider1-b618afd9-1280.webp",
+          "width": 1280,
+          "ssim": 0.98966,
+          "bytes": 86070
+        },
+        {
+          "src": "assets/optimized/marketing-pr-slider1-b618afd9-2560.webp",
+          "width": 2560,
+          "ssim": 0.99581,
+          "bytes": 401494
+        }
+      ],
+      "width": 6720,
+      "height": 3068,
+      "display": [
+        {
+          "page": "marketing&pr.html",
+          "viewport": 375,
+          "width": 375,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 768,
+          "width": 768,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 1440,
+          "width": 1440,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 1920,
+          "width": 1920,
+          "height": 900,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 3349729,
+      "hero": true,
+      "afterBytes": 401494
+    },
+    {
+      "original": "assets/Marketing&PR-Slider2.webp",
+      "fallback": "assets/optimized/marketing-pr-slider2-d1b9048a-2048.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/marketing-pr-slider2-d1b9048a-640.webp",
+          "width": 640,
+          "ssim": 0.98694,
+          "bytes": 56008
+        },
+        {
+          "src": "assets/optimized/marketing-pr-slider2-d1b9048a-1280.webp",
+          "width": 1280,
+          "ssim": 0.99375,
+          "bytes": 162562
+        },
+        {
+          "src": "assets/optimized/marketing-pr-slider2-d1b9048a-2048.webp",
+          "width": 2048,
+          "ssim": 1.0,
+          "bytes": 264608
+        }
+      ],
+      "width": 2048,
+      "height": 1367,
+      "display": [
+        {
+          "page": "marketing&pr.html",
+          "viewport": 375,
+          "width": 390,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 768,
+          "width": 799,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 1440,
+          "width": 1498,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 1920,
+          "width": 1997,
+          "height": 936,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 264608,
+      "hero": true,
+      "afterBytes": 264608
+    },
+    {
+      "original": "assets/Marketing&PR-Slider3.webp",
+      "fallback": "assets/optimized/marketing-pr-slider3-9190329a-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/marketing-pr-slider3-9190329a-640.webp",
+          "width": 640,
+          "ssim": 0.98895,
+          "bytes": 71332
+        },
+        {
+          "src": "assets/optimized/marketing-pr-slider3-9190329a-1280.webp",
+          "width": 1280,
+          "ssim": 0.99466,
+          "bytes": 212462
+        },
+        {
+          "src": "assets/optimized/marketing-pr-slider3-9190329a-2560.webp",
+          "width": 2560,
+          "ssim": 0.99763,
+          "bytes": 592206
+        }
+      ],
+      "width": 4000,
+      "height": 2667,
+      "display": [],
+      "beforeBytes": 667718,
+      "hero": true,
+      "afterBytes": 592206
+    },
+    {
+      "original": "assets/marketing-and-pr2.webp",
+      "fallback": "assets/optimized/marketing-and-pr2-4478d16d-1200.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/marketing-and-pr2-4478d16d-640.webp",
+          "width": 640,
+          "ssim": 0.99074,
+          "bytes": 90580
+        },
+        {
+          "src": "assets/optimized/marketing-and-pr2-4478d16d-1200.webp",
+          "width": 1200,
+          "ssim": 1.0,
+          "bytes": 179892
+        }
+      ],
+      "width": 1200,
+      "height": 1600,
+      "display": [
+        {
+          "page": "marketing&pr.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 179892,
+      "hero": false,
+      "afterBytes": 179892
+    },
+    {
+      "original": "assets/marketing-and-pr3.webp",
+      "fallback": "assets/optimized/marketing-and-pr3-2c0baa19-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/marketing-and-pr3-2c0baa19-640.webp",
+          "width": 640,
+          "ssim": 0.98828,
+          "bytes": 79328
+        },
+        {
+          "src": "assets/optimized/marketing-and-pr3-2c0baa19-1280.webp",
+          "width": 1280,
+          "ssim": 0.99512,
+          "bytes": 251132
+        }
+      ],
+      "width": 4000,
+      "height": 2604,
+      "display": [
+        {
+          "page": "marketing&pr.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "marketing&pr.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 1342190,
+      "hero": false,
+      "afterBytes": 251132
+    },
+    {
+      "original": "assets/networking-gastronomie.webp",
+      "fallback": "assets/optimized/networking-gastronomie-d6aa8b6e-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/networking-gastronomie-d6aa8b6e-640.webp",
+          "width": 640,
+          "ssim": 0.98797,
+          "bytes": 33372
+        },
+        {
+          "src": "assets/optimized/networking-gastronomie-d6aa8b6e-960.webp",
+          "width": 960,
+          "ssim": 0.98857,
+          "bytes": 59932
+        }
+      ],
+      "width": 5600,
+      "height": 3733,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 323,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 327,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 334,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 324,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 2441594,
+      "hero": false,
+      "afterBytes": 59932
+    },
+    {
+      "original": "assets/OGN_4217.JPG",
+      "fallback": "assets/optimized/ogn-4217-26dd5c41-1344.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/ogn-4217-26dd5c41-640.webp",
+          "width": 640,
+          "ssim": 0.98826,
+          "bytes": 66376
+        },
+        {
+          "src": "assets/optimized/ogn-4217-26dd5c41-1344.webp",
+          "width": 1344,
+          "ssim": 0.99251,
+          "bytes": 199722
+        }
+      ],
+      "width": 1600,
+      "height": 1065,
+      "display": [
+        {
+          "page": "index.html",
+          "viewport": 375,
+          "width": 315,
+          "height": 209,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 768,
+          "width": 657,
+          "height": 340,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 1440,
+          "width": 483,
+          "height": 522,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 1920,
+          "width": 663,
+          "height": 522,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 375,
+          "width": 315,
+          "height": 209,
+          "aboveFold": true
+        },
+        {
+          "page": "services.html",
+          "viewport": 768,
+          "width": 657,
+          "height": 340,
+          "aboveFold": true
+        },
+        {
+          "page": "services.html",
+          "viewport": 1440,
+          "width": 483,
+          "height": 522,
+          "aboveFold": true
+        },
+        {
+          "page": "services.html",
+          "viewport": 1920,
+          "width": 663,
+          "height": 522,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 1342974,
+      "hero": false,
+      "afterBytes": 199722
+    },
+    {
+      "original": "assets/peakpx.webp",
+      "fallback": "assets/optimized/peakpx-18a0ab5f-832.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/peakpx-18a0ab5f-640.webp",
+          "width": 640,
+          "ssim": 0.98879,
+          "bytes": 79206
+        },
+        {
+          "src": "assets/optimized/peakpx-18a0ab5f-832.webp",
+          "width": 832,
+          "ssim": 0.99111,
+          "bytes": 114878
+        }
+      ],
+      "width": 1280,
+      "height": 860,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 335,
+          "height": 295,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 352,
+          "height": 310,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 364,
+          "height": 320,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 364,
+          "height": 320,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 155426,
+      "hero": false,
+      "afterBytes": 114878
+    },
+    {
+      "original": "assets/rent-a-car.webp",
+      "fallback": "assets/optimized/rent-a-car-31bafb60-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/rent-a-car-31bafb60-640.webp",
+          "width": 640,
+          "ssim": 0.98721,
+          "bytes": 44036
+        },
+        {
+          "src": "assets/optimized/rent-a-car-31bafb60-960.webp",
+          "width": 960,
+          "ssim": 0.98966,
+          "bytes": 75262
+        }
+      ],
+      "width": 5356,
+      "height": 3571,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 296,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 300,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 304,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 289,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 690974,
+      "hero": false,
+      "afterBytes": 75262
+    },
+    {
+      "original": "assets/TeamBuilding-Slider1.webp",
+      "fallback": "assets/optimized/teambuilding-slider1-6f95e071-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/teambuilding-slider1-6f95e071-640.webp",
+          "width": 640,
+          "ssim": 0.98839,
+          "bytes": 49174
+        },
+        {
+          "src": "assets/optimized/teambuilding-slider1-6f95e071-1280.webp",
+          "width": 1280,
+          "ssim": 0.99287,
+          "bytes": 144876
+        },
+        {
+          "src": "assets/optimized/teambuilding-slider1-6f95e071-2560.webp",
+          "width": 2560,
+          "ssim": 0.9964,
+          "bytes": 488386
+        }
+      ],
+      "width": 4256,
+      "height": 2832,
+      "display": [
+        {
+          "page": "teambuilding.html",
+          "viewport": 375,
+          "width": 375,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 768,
+          "width": 768,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1440,
+          "width": 1440,
+          "height": 900,
+          "aboveFold": true
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1920,
+          "width": 1920,
+          "height": 900,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 881680,
+      "hero": true,
+      "afterBytes": 488386
+    },
+    {
+      "original": "assets/TeamBuilding-Slider2.webp",
+      "fallback": "assets/optimized/teambuilding-slider2-4e8704c1-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/teambuilding-slider2-4e8704c1-640.webp",
+          "width": 640,
+          "ssim": 0.99139,
+          "bytes": 74648
+        },
+        {
+          "src": "assets/optimized/teambuilding-slider2-4e8704c1-1280.webp",
+          "width": 1280,
+          "ssim": 0.99571,
+          "bytes": 230604
+        },
+        {
+          "src": "assets/optimized/teambuilding-slider2-4e8704c1-2560.webp",
+          "width": 2560,
+          "ssim": 0.99815,
+          "bytes": 868398
+        }
+      ],
+      "width": 4256,
+      "height": 2832,
+      "display": [
+        {
+          "page": "teambuilding.html",
+          "viewport": 375,
+          "width": 390,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 768,
+          "width": 799,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1440,
+          "width": 1498,
+          "height": 936,
+          "aboveFold": true
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1920,
+          "width": 1997,
+          "height": 936,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 1739648,
+      "hero": true,
+      "afterBytes": 868398
+    },
+    {
+      "original": "assets/TeamBuilding-Slider3.webp",
+      "fallback": "assets/optimized/teambuilding-slider3-dd5a6d87-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/teambuilding-slider3-dd5a6d87-640.webp",
+          "width": 640,
+          "ssim": 0.99205,
+          "bytes": 129438
+        },
+        {
+          "src": "assets/optimized/teambuilding-slider3-dd5a6d87-1280.webp",
+          "width": 1280,
+          "ssim": 0.99637,
+          "bytes": 498168
+        },
+        {
+          "src": "assets/optimized/teambuilding-slider3-dd5a6d87-2560.webp",
+          "width": 2560,
+          "ssim": 0.99858,
+          "bytes": 1824014
+        }
+      ],
+      "width": 4032,
+      "height": 3024,
+      "display": [],
+      "beforeBytes": 3110090,
+      "hero": true,
+      "afterBytes": 1824014
+    },
+    {
+      "original": "assets/Teambuilding1.webp",
+      "fallback": "assets/optimized/teambuilding1-c1dfea43-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/teambuilding1-c1dfea43-640.webp",
+          "width": 640,
+          "ssim": 0.98653,
+          "bytes": 58724
+        },
+        {
+          "src": "assets/optimized/teambuilding1-c1dfea43-1280.webp",
+          "width": 1280,
+          "ssim": 0.99263,
+          "bytes": 155172
+        }
+      ],
+      "width": 4256,
+      "height": 2832,
+      "display": [
+        {
+          "page": "teambuilding.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 971266,
+      "hero": false,
+      "afterBytes": 155172
+    },
+    {
+      "original": "assets/Teambuilding2.webp",
+      "fallback": "assets/optimized/teambuilding2-7b8be431-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/teambuilding2-7b8be431-640.webp",
+          "width": 640,
+          "ssim": 0.99418,
+          "bytes": 118750
+        },
+        {
+          "src": "assets/optimized/teambuilding2-7b8be431-960.webp",
+          "width": 960,
+          "ssim": 1.0,
+          "bytes": 173568
+        }
+      ],
+      "width": 960,
+      "height": 763,
+      "display": [
+        {
+          "page": "teambuilding.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 173568,
+      "hero": false,
+      "afterBytes": 173568
+    },
+    {
+      "original": "assets/Teambuilding3.webp",
+      "fallback": "assets/optimized/teambuilding3-cacef633-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/teambuilding3-cacef633-640.webp",
+          "width": 640,
+          "ssim": 0.99072,
+          "bytes": 93092
+        },
+        {
+          "src": "assets/optimized/teambuilding3-cacef633-1280.webp",
+          "width": 1280,
+          "ssim": 0.9957,
+          "bytes": 317394
+        }
+      ],
+      "width": 4256,
+      "height": 2832,
+      "display": [
+        {
+          "page": "teambuilding.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "teambuilding.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 1979752,
+      "hero": false,
+      "afterBytes": 317394
+    },
+    {
+      "original": "assets/Total & Napoca Rally Academy-0006.jpg",
+      "fallback": "assets/optimized/total-napoca-rally-academy-0006-848b28ed-2560.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/total-napoca-rally-academy-0006-848b28ed-640.webp",
+          "width": 640,
+          "ssim": 0.98891,
+          "bytes": 44028
+        },
+        {
+          "src": "assets/optimized/total-napoca-rally-academy-0006-848b28ed-1280.webp",
+          "width": 1280,
+          "ssim": 0.99325,
+          "bytes": 102594
+        },
+        {
+          "src": "assets/optimized/total-napoca-rally-academy-0006-848b28ed-2560.webp",
+          "width": 2560,
+          "ssim": 0.99566,
+          "bytes": 239968
+        }
+      ],
+      "width": 4096,
+      "height": 2731,
+      "display": [],
+      "beforeBytes": 1943336,
+      "hero": true,
+      "afterBytes": 239968
+    },
+    {
+      "original": "assets/transferuri-private.webp",
+      "fallback": "assets/optimized/transferuri-private-72f54132-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/transferuri-private-72f54132-640.webp",
+          "width": 640,
+          "ssim": 0.98774,
+          "bytes": 49742
+        },
+        {
+          "src": "assets/optimized/transferuri-private-72f54132-960.webp",
+          "width": 960,
+          "ssim": 0.99129,
+          "bytes": 85132
+        }
+      ],
+      "width": 8192,
+      "height": 5464,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 296,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 300,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 304,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 289,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 2746428,
+      "hero": false,
+      "afterBytes": 85132
+    },
+    {
+      "original": "assets/transport-aerian.webp",
+      "fallback": "assets/optimized/transport-aerian-715f4603-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/transport-aerian-715f4603-640.webp",
+          "width": 640,
+          "ssim": 0.98641,
+          "bytes": 31056
+        },
+        {
+          "src": "assets/optimized/transport-aerian-715f4603-960.webp",
+          "width": 960,
+          "ssim": 0.99014,
+          "bytes": 56956
+        }
+      ],
+      "width": 4239,
+      "height": 2830,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 296,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 300,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 304,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 318,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 351408,
+      "hero": false,
+      "afterBytes": 56956
+    },
+    {
+      "original": "assets/transport-feroviar.webp",
+      "fallback": "assets/optimized/transport-feroviar-9cb8fd3b-960.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/transport-feroviar-9cb8fd3b-640.webp",
+          "width": 640,
+          "ssim": 0.98834,
+          "bytes": 73624
+        },
+        {
+          "src": "assets/optimized/transport-feroviar-9cb8fd3b-960.webp",
+          "width": 960,
+          "ssim": 0.99179,
+          "bytes": 140484
+        }
+      ],
+      "width": 8256,
+      "height": 5504,
+      "display": [
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 375,
+          "width": 341,
+          "height": 271,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 768,
+          "width": 321,
+          "height": 300,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1440,
+          "width": 399,
+          "height": 304,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement.html",
+          "viewport": 1920,
+          "width": 551,
+          "height": 318,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 375,
+          "width": 319,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 768,
+          "width": 337,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1440,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        },
+        {
+          "page": "businesstravelmanagement2.html",
+          "viewport": 1920,
+          "width": 276,
+          "height": 155,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 3936496,
+      "hero": false,
+      "afterBytes": 140484
+    },
+    {
+      "original": "assets/vladilas-2024-09-25-global-growth-delta-print-0100.jpg",
+      "fallback": "assets/optimized/vladilas-2024-09-25-global-growth-delta-print-0100-1a68141e-1216.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/vladilas-2024-09-25-global-growth-delta-print-0100-1a68141e-640.webp",
+          "width": 640,
+          "ssim": 0.98573,
+          "bytes": 98770
+        },
+        {
+          "src": "assets/optimized/vladilas-2024-09-25-global-growth-delta-print-0100-1a68141e-1216.webp",
+          "width": 1216,
+          "ssim": 0.99256,
+          "bytes": 315674
+        }
+      ],
+      "width": 5272,
+      "height": 3948,
+      "display": [
+        {
+          "page": "index.html",
+          "viewport": 375,
+          "width": 320,
+          "height": 224,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 768,
+          "width": 669,
+          "height": 346,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 1440,
+          "width": 493,
+          "height": 532,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 1920,
+          "width": 676,
+          "height": 532,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 375,
+          "width": 315,
+          "height": 220,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 768,
+          "width": 657,
+          "height": 340,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 1440,
+          "width": 490,
+          "height": 529,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 1920,
+          "width": 676,
+          "height": 532,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 10893202,
+      "hero": false,
+      "afterBytes": 315674
+    },
+    {
+      "original": "assets/w Events - Marketing.jpg",
+      "fallback": "assets/optimized/w-events-marketing-6e8d397a-1408.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/w-events-marketing-6e8d397a-640.webp",
+          "width": 640,
+          "ssim": 0.99125,
+          "bytes": 38646
+        },
+        {
+          "src": "assets/optimized/w-events-marketing-6e8d397a-1408.webp",
+          "width": 1408,
+          "ssim": 0.99437,
+          "bytes": 92154
+        }
+      ],
+      "width": 5472,
+      "height": 3648,
+      "display": [
+        {
+          "page": "index.html",
+          "viewport": 375,
+          "width": 320,
+          "height": 213,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 768,
+          "width": 669,
+          "height": 346,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 1440,
+          "width": 493,
+          "height": 532,
+          "aboveFold": false
+        },
+        {
+          "page": "index.html",
+          "viewport": 1920,
+          "width": 676,
+          "height": 532,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 375,
+          "width": 315,
+          "height": 210,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 768,
+          "width": 657,
+          "height": 340,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 1440,
+          "width": 490,
+          "height": 529,
+          "aboveFold": false
+        },
+        {
+          "page": "services.html",
+          "viewport": 1920,
+          "width": 676,
+          "height": 532,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 9784891,
+      "hero": false,
+      "afterBytes": 92154
+    },
+    {
+      "original": "assets/WhatsApp Image 2026-11-19 at 13.34.31.jpeg",
+      "fallback": "assets/optimized/whatsapp-image-2026-11-19-at-13-34-31-d0c68ad1-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/whatsapp-image-2026-11-19-at-13-34-31-d0c68ad1-640.webp",
+          "width": 640,
+          "ssim": 0.98901,
+          "bytes": 71922
+        },
+        {
+          "src": "assets/optimized/whatsapp-image-2026-11-19-at-13-34-31-d0c68ad1-1280.webp",
+          "width": 1280,
+          "ssim": 0.99416,
+          "bytes": 219504
+        }
+      ],
+      "width": 1536,
+      "height": 1024,
+      "display": [
+        {
+          "page": "about.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 231,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 485,
+          "aboveFold": false
+        },
+        {
+          "page": "about.html",
+          "viewport": 1440,
+          "width": 723,
+          "height": 482,
+          "aboveFold": true
+        },
+        {
+          "page": "about.html",
+          "viewport": 1920,
+          "width": 721,
+          "height": 480,
+          "aboveFold": true
+        }
+      ],
+      "beforeBytes": 430979,
+      "hero": false,
+      "afterBytes": 219504
+    },
+    {
+      "original": "assets/Wienerberger 20 years (624).JPG",
+      "fallback": "assets/optimized/wienerberger-20-years-624-064fed12-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/wienerberger-20-years-624-064fed12-640.webp",
+          "width": 640,
+          "ssim": 0.98685,
+          "bytes": 33128
+        },
+        {
+          "src": "assets/optimized/wienerberger-20-years-624-064fed12-1280.webp",
+          "width": 1280,
+          "ssim": 0.99094,
+          "bytes": 110154
+        }
+      ],
+      "width": 6720,
+      "height": 4480,
+      "display": [
+        {
+          "page": "businessevents.html",
+          "viewport": 375,
+          "width": 347,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 768,
+          "width": 728,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1440,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        },
+        {
+          "page": "businessevents.html",
+          "viewport": 1920,
+          "width": 588,
+          "height": 330,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 12677227,
+      "hero": false,
+      "afterBytes": 110154
+    },
+    {
+      "original": "assets/Explore Banat Crisana 1.webp",
+      "fallback": "assets/optimized/explore-banat-crisana-1-714bda7c-1024.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/explore-banat-crisana-1-714bda7c-640.webp",
+          "width": 640,
+          "ssim": 0.99135,
+          "bytes": 84596
+        },
+        {
+          "src": "assets/optimized/explore-banat-crisana-1-714bda7c-1024.webp",
+          "width": 1024,
+          "ssim": 0.99551,
+          "bytes": 201418
+        }
+      ],
+      "width": 2000,
+      "height": 1124,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 335,
+          "height": 295,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 352,
+          "height": 310,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 364,
+          "height": 320,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 364,
+          "height": 320,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 394642,
+      "hero": false,
+      "afterBytes": 201418
+    },
+    {
+      "original": "assets/Explore Dobrogea Delta 4.webp",
+      "fallback": "assets/optimized/explore-dobrogea-delta-4-0c1de0b7-832.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/explore-dobrogea-delta-4-0c1de0b7-640.webp",
+          "width": 640,
+          "ssim": 0.98829,
+          "bytes": 35976
+        },
+        {
+          "src": "assets/optimized/explore-dobrogea-delta-4-0c1de0b7-832.webp",
+          "width": 832,
+          "ssim": 0.98912,
+          "bytes": 50684
+        }
+      ],
+      "width": 5760,
+      "height": 3840,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 335,
+          "height": 295,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 352,
+          "height": 310,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 364,
+          "height": 320,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 364,
+          "height": 320,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 338760,
+      "hero": false,
+      "afterBytes": 50684
+    },
+    {
+      "original": "assets/Explore Muntenia Bucuresti 2.webp",
+      "fallback": "assets/optimized/explore-muntenia-bucuresti-2-7414e091-768.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/explore-muntenia-bucuresti-2-7414e091-640.webp",
+          "width": 640,
+          "ssim": 0.99209,
+          "bytes": 70070
+        },
+        {
+          "src": "assets/optimized/explore-muntenia-bucuresti-2-7414e091-768.webp",
+          "width": 768,
+          "ssim": 0.98876,
+          "bytes": 75086
+        }
+      ],
+      "width": 1000,
+      "height": 750,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 335,
+          "height": 295,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 352,
+          "height": 310,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 364,
+          "height": 320,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 364,
+          "height": 320,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 95032,
+      "hero": false,
+      "afterBytes": 75086
+    },
+    {
+      "original": "assets/Explore Transilvania Hunedoara.webp",
+      "fallback": "assets/optimized/explore-transilvania-hunedoara-b8672cdd-1024.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/explore-transilvania-hunedoara-b8672cdd-640.webp",
+          "width": 640,
+          "ssim": 0.99008,
+          "bytes": 79736
+        },
+        {
+          "src": "assets/optimized/explore-transilvania-hunedoara-b8672cdd-1024.webp",
+          "width": 1024,
+          "ssim": 0.99444,
+          "bytes": 178138
+        }
+      ],
+      "width": 3861,
+      "height": 2071,
+      "display": [
+        {
+          "page": "abexperience.html",
+          "viewport": 375,
+          "width": 335,
+          "height": 295,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 768,
+          "width": 352,
+          "height": 310,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1440,
+          "width": 364,
+          "height": 320,
+          "aboveFold": false
+        },
+        {
+          "page": "abexperience.html",
+          "viewport": 1920,
+          "width": 364,
+          "height": 320,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 801532,
+      "hero": false,
+      "afterBytes": 178138
+    },
+    {
+      "original": "assets/aLeisure Aventura.webp",
+      "fallback": "assets/optimized/aleisure-aventura-dd89efd3-800.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/aleisure-aventura-dd89efd3-640.webp",
+          "width": 640,
+          "ssim": 0.98641,
+          "bytes": 70302
+        },
+        {
+          "src": "assets/optimized/aleisure-aventura-dd89efd3-800.webp",
+          "width": 800,
+          "ssim": 1.0,
+          "bytes": 82452
+        }
+      ],
+      "width": 800,
+      "height": 1064,
+      "display": [
+        {
+          "page": "leisure.html",
+          "viewport": 375,
+          "width": 321,
+          "height": 569,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 768,
+          "width": 210,
+          "height": 611,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1440,
+          "width": 365,
+          "height": 416,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1920,
+          "width": 365,
+          "height": 416,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 82452,
+      "hero": false,
+      "afterBytes": 82452
+    },
+    {
+      "original": "assets/aLeisure Concept Experienta.webp",
+      "fallback": "assets/optimized/aleisure-concept-experienta-4a90b44d-800.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/aleisure-concept-experienta-4a90b44d-640.webp",
+          "width": 640,
+          "ssim": 0.99038,
+          "bytes": 72472
+        },
+        {
+          "src": "assets/optimized/aleisure-concept-experienta-4a90b44d-800.webp",
+          "width": 800,
+          "ssim": 1.0,
+          "bytes": 82292
+        }
+      ],
+      "width": 800,
+      "height": 1035,
+      "display": [
+        {
+          "page": "leisure.html",
+          "viewport": 375,
+          "width": 324,
+          "height": 431,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 768,
+          "width": 684,
+          "height": 451,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1440,
+          "width": 413,
+          "height": 348,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1920,
+          "width": 413,
+          "height": 348,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 82292,
+      "hero": false,
+      "afterBytes": 82292
+    },
+    {
+      "original": "assets/aLeisure Experiente1.webp",
+      "fallback": "assets/optimized/aleisure-experiente1-9e8e59e8-1600.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/aleisure-experiente1-9e8e59e8-640.webp",
+          "width": 640,
+          "ssim": 0.99222,
+          "bytes": 96860
+        },
+        {
+          "src": "assets/optimized/aleisure-experiente1-9e8e59e8-1280.webp",
+          "width": 1280,
+          "ssim": 0.99619,
+          "bytes": 351424
+        },
+        {
+          "src": "assets/optimized/aleisure-experiente1-9e8e59e8-1600.webp",
+          "width": 1600,
+          "ssim": 0.99692,
+          "bytes": 516542
+        }
+      ],
+      "width": 6048,
+      "height": 4024,
+      "display": [
+        {
+          "page": "leisure.html",
+          "viewport": 375,
+          "width": 321,
+          "height": 569,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 768,
+          "width": 210,
+          "height": 611,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1440,
+          "width": 365,
+          "height": 416,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1920,
+          "width": 365,
+          "height": 416,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 3915826,
+      "hero": false,
+      "afterBytes": 516542
+    },
+    {
+      "original": "assets/aLeisure private escapes.webp",
+      "fallback": "assets/optimized/aleisure-private-escapes-6c6e39f2-640.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/aleisure-private-escapes-6c6e39f2-640.webp",
+          "width": 640,
+          "ssim": 0.98837,
+          "bytes": 114780
+        }
+      ],
+      "width": 800,
+      "height": 1067,
+      "display": [
+        {
+          "page": "leisure.html",
+          "viewport": 375,
+          "width": 315,
+          "height": 258,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 768,
+          "width": 323,
+          "height": 258,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1440,
+          "width": 312,
+          "height": 193,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1920,
+          "width": 312,
+          "height": 193,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 142690,
+      "hero": false,
+      "afterBytes": 114780
+    },
+    {
+      "original": "assets/aLeisure resorts.webp",
+      "fallback": "assets/optimized/aleisure-resorts-9766e762-1280.webp",
+      "variants": [
+        {
+          "src": "assets/optimized/aleisure-resorts-9766e762-640.webp",
+          "width": 640,
+          "ssim": 0.99221,
+          "bytes": 120070
+        },
+        {
+          "src": "assets/optimized/aleisure-resorts-9766e762-1280.webp",
+          "width": 1280,
+          "ssim": 0.9972,
+          "bytes": 394878
+        }
+      ],
+      "width": 3000,
+      "height": 2173,
+      "display": [
+        {
+          "page": "leisure.html",
+          "viewport": 375,
+          "width": 315,
+          "height": 258,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 768,
+          "width": 323,
+          "height": 534,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1440,
+          "width": 312,
+          "height": 400,
+          "aboveFold": false
+        },
+        {
+          "page": "leisure.html",
+          "viewport": 1920,
+          "width": 312,
+          "height": 400,
+          "aboveFold": false
+        }
+      ],
+      "beforeBytes": 885092,
+      "hero": false,
+      "afterBytes": 394878
+    }
+  ],
+  "videos": [
+    {
+      "original": "assets/about-us-web.mp4",
+      "fallback": "assets/about-us-web.mp4",
+      "beforeBytes": 11516066,
+      "afterBytes": 10217838,
+      "width": 1920,
+      "height": 818,
+      "fps": 30,
+      "duration": 35.5,
+      "ssim": 0.990535
+    }
+  ],
+  "summary": {
+    "localMediaBeforeBytes": 313848279,
+    "localMediaAfterBytes": 57398635,
+    "fallbackBeforeBytes": 163288953,
+    "fallbackAfterBytes": 31282526,
+    "allVariantBytes": 44132294,
+    "minLuminanceSsim": 0.9751,
+    "medianLuminanceSsim": 0.99207,
+    "metadataFinalRasterVideoFiles": 322,
+    "metadataFinalTagged": 0
+  }
+}

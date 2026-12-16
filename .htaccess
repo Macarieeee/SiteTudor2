@@ -1,0 +1,55 @@
+# Apache/cPanel production settings. Requires AllowOverride on the document root.
+Options -Indexes
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+
+<IfModule mod_mime.c>
+  AddType image/avif .avif
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+  AddType video/mp4 .mp4
+</IfModule>
+
+<IfModule mod_filter.c>
+  <IfModule mod_deflate.c>
+    # Compress text formats only; leave encoded media and range requests unchanged.
+    AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json application/xml text/xml image/svg+xml
+  </IfModule>
+</IfModule>
+
+# Authorize against the request path even when a nested export has its own rewrite rules.
+<If "%{REQUEST_URI} =~ m#(?i)^/(?:[.]git|[.]audit|docs|scripts)(?:/|$)#">
+  Require all denied
+</If>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Never serve repository metadata, local audit evidence, or setup documents.
+  RewriteRule (^|/)(\.git|\.audit|docs|scripts)(/|$) - [F,L,NC]
+  # Resolve retired addresses directly to the final scheme, host and page.
+  RewriteRule ^service\.html$ https://avantsolutions.ro/businessevents.html [R=301,L]
+  RewriteRule ^businesstravelmanagement2\.html$ https://avantsolutions.ro/businesstravelmanagement.html [R=301,L]
+  RewriteRule ^leisuretravel\.html$ https://avantsolutions.ro/leisure.html [R=301,L]
+  RewriteCond %{HTTP_HOST} ^(?:www\.)?avantsolutions\.ro$ [NC]
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\.avantsolutions\.ro$ [NC]
+  RewriteRule ^ https://avantsolutions.ro%{REQUEST_URI} [R=301,L,NE]
+</IfModule>
+
+<FilesMatch "(?i)(^\.|\.(?:md|log|bak|ini|sql|env)$|^(?:avant-resend|config(?:\.example)?)\.php$)">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  # Bundles shipped under Webflow build identifiers can be reused for a day.
+  <FilesMatch "^webflow\.(?:schunk\.|[0-9a-f]{8}\.)[0-9a-f]{16}\.js$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+  # BEGIN generated CSP
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-016bXy0xWr2MHHLDmoJeGnmbS822vpsvjl9j83se2Lo=' 'sha256-3tFs8YqyUlSJfDsGZ1vsYQwJLn/u1mnU1auL3wwfV64=' 'sha256-8L+IXgGICXGdVmCZxssE9Z6PVToHIPqC+SW5cAd4nE4=' 'sha256-L8rrtU+aRgr590KJmV24gHZIVvbQU6Itvjpw4LTQ2ko=' 'sha256-SfJKdOPALMifO/F8KqJc+giSVqeGOisxqL+J4oytd2Y=' 'sha256-T5LvcF8ZdX4otx061DL5NxobZv3kc05wVxSJ9tyO+L4=' 'sha256-alopvJJ/j5saHYxVwAj+XuJP/99GzZ1YVwqc3SWNmng=' 'sha256-s8T1iWwqfi7OlOriWSPUeWBUyJylAzCfhjtCy+VjHl4='; script-src-attr 'none'; style-src 'self'; style-src-elem 'self' 'sha256-MDuKWmwLEBD3/57f4E44HsewLMzDfwarizUU6xNajQY=' 'sha256-alQkhzRik30p4D42M4x52HUwzK1/HLrcDh9ydLkkoOI=' 'sha256-gZA5AsmQe5dXBOQ3YD/PpW4E/UKdpUp67imkQBc8ntY=' 'sha256-gjpduXpT6X602Zbd2rk+3jeBnXHNOSpzMBOU0QmDBJw=' 'sha256-phMWDE67eRriwPXC3sWhsq18fYhRDCFb3sIGw+BN92A='; style-src-attr 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src 'none'; worker-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'self'"
+  # END generated CSP
+</IfModule>

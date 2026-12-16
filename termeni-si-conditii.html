@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="ro">
   <head>
+    <script src="form-safety.js"></script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Termenii și condițiile de utilizare a website-ului Avant Solutions" />
+    <meta name="description" content="Condițiile aplicabile navigării și utilizării website-ului Avant Solutions." />
     <title>Termeni și Condiții | Avant Solutions</title>
-    <link href="https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/css/devflow-nx.webflow.dc9713a53.min.css" rel="stylesheet" type="text/css" />
+    <link rel="canonical" href="https://avantsolutions.ro/termeni-si-conditii.html" />
+    <link href="assets/vendor/webflow/devflow-nx.webflow.dc9713a53.min.css" rel="stylesheet" type="text/css" integrity="sha384-KjxtnVsICEdPCfORL/+/bOj/z2/6YaJD2oDXd/4QkTIbQ2EuWwn3TbtEt9brQPtb" crossorigin="anonymous" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body class="main-body privacy-page">
@@ -25,35 +27,35 @@
         <div class="privacy-content container">
           <article>
             <h2>Informații despre proprietarul website-ului</h2>
-            <p>Website-ul <a href="http://www.avantsolutions.ro">www.avantsolutions.ro</a> este proprietatea SC Avant Solutions SRL, cu sediul în București, Str. Săgeții nr. 5, înregistrată la Registrul Comerțului cu nr. J40/12198/2010, având CUI RO30815634.</p>
+            <p><a href="https://avantsolutions.ro/">avantsolutions.ro</a> prezintă serviciile Avant Solutions. Adresa de contact afișată pe site este Strada Dianei nr. 16, sector 2, București.</p>
+            <p><strong>De confirmat înainte de publicare.</strong> Denumirea persoanei juridice care operează site-ul, sediul social, codul unic de înregistrare și numărul din registrul comerțului.</p>
           </article>
 
           <article>
-            <h2>Acceptarea termenilor</h2>
-            <p>Prin navigarea și utilizarea acestui website vă exprimați acordul cu privire la termenii și condițiile detaliate mai jos.</p>
+            <h2>Utilizarea site-ului</h2>
+            <p>Paginile prezintă servicii și permit transmiterea unei cereri de ofertă. Trimiterea cererii prin site nu încheie un contract. Condițiile unei prestări se stabilesc separat, în funcție de serviciul solicitat.</p>
           </article>
 
           <article>
             <h2>Drepturi de autor</h2>
-            <p>Toate informațiile și imaginile prezentate pe acest website aparțin SC Avant Solutions SRL și nu pot fi utilizate, reproduse sau distribuite fără acordul companiei și fără respectarea drepturilor de autor.</p>
-            <p>Folosirea acestora fără acordul companiei se sancționează conform legislației în vigoare.</p>
+            <p>Textele, imaginile, mărcile și alte materiale pot fi protejate prin drepturi de autor sau alte drepturi de proprietate intelectuală, inclusiv drepturi ale terților. Folosește materialele cu respectarea acestor drepturi. Pentru permisiuni, adresează-te titularului drepturilor.</p>
           </article>
 
           <article>
-            <h2>Utilizarea conținutului</h2>
-            <p>Conținutul informațiilor prezentate pe acest website poate fi folosit exclusiv în scop personal și necomercial, cu condiția respectării drepturilor de autor.</p>
-            <p>Este interzisă utilizarea website-ului pentru transmiterea oricărui material cu caracter amenințător, fals sau înșelător, precum și a oricărui material care poate încuraja sau constitui o infracțiune.</p>
+            <h2>Utilizarea formularelor</h2>
+            <p>Folosește formularele pentru solicitări despre serviciile prezentate sau despre abonarea la newsletter. Nu le folosi pentru mesaje nesolicitate, înșelătoare, abuzive sau ilegale.</p>
+            <p>Detaliile despre folosirea datelor transmise sunt prezentate în <a href="politica-de-confidentialitate.html">politica de confidențialitate și cookie-uri</a>.</p>
           </article>
 
           <article>
             <h2>Legislație aplicabilă și soluționarea disputelor</h2>
-            <p>Prezentul document se supune legislației din România, cu jurisdicție exclusivă asupra oricăror dispute care pot apărea în legătură cu Termenii și Condițiile de utilizare a website-ului <a href="http://www.avantsolutions.ro">www.avantsolutions.ro</a>.</p>
-            <p>În cazul unor eventuale conflicte, se va încerca soluționarea acestora pe cale amiabilă. Dacă acest lucru nu este posibil, conflictul va fi soluționat în instanță, în conformitate cu legislația în vigoare.</p>
+            <p>Se aplică legislația din România, cu respectarea normelor imperative aplicabile și a drepturilor pe care acestea le acordă utilizatorilor.</p>
+            <p>Pentru o neînțelegere poți folosi datele de contact de mai jos. Dacă nu se ajunge la o soluție amiabilă, competența se stabilește potrivit legii.</p>
           </article>
 
           <article>
             <h2>Contact</h2>
-            <p>Pentru mai multe informații privind Termenii și Condițiile de utilizare a website-ului, ne puteți contacta la adresa de e-mail: <a href="mailto:office@avantsolutions.ro">office@avantsolutions.ro</a>.</p>
+            <p>Pentru întrebări despre utilizarea site-ului, scrie la <a href="mailto:office@avantsolutions.ro">office@avantsolutions.ro</a> sau folosește <a href="contactUs.html">pagina de contact</a>.</p>
           </article>
         </div>
       </section>
@@ -75,10 +77,15 @@
           var closeButton = document.querySelector('.close-navbar-icon');
           var menu = document.querySelector('.nav-menu-wrapper');
           if (menuButton && menu) {
-            menuButton.addEventListener('click', function () { menu.classList.add('privacy-menu-open'); });
+            menuButton.setAttribute('aria-expanded', 'false');
+            menuButton.addEventListener('click', function () { menu.classList.add('privacy-menu-open'); menuButton.setAttribute('aria-expanded', 'true'); });
+            menuButton.addEventListener('keydown', function (event) { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); menuButton.click(); } });
           }
           if (closeButton && menu) {
-            closeButton.addEventListener('click', function () { menu.classList.remove('privacy-menu-open'); });
+            closeButton.setAttribute('role', 'button'); closeButton.setAttribute('tabindex', '0');
+            closeButton.addEventListener('click', function () { menu.classList.remove('privacy-menu-open'); menuButton.setAttribute('aria-expanded', 'false'); menuButton.focus(); });
+            closeButton.addEventListener('keydown', function (event) { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); closeButton.click(); } });
+            document.addEventListener('keydown', function (event) { if (event.key === 'Escape' && menu.classList.contains('privacy-menu-open')) closeButton.click(); });
           }
         });
     </script>

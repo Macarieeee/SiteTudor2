@@ -2,59 +2,59 @@
 // Cheia trebuie să corespundă atributului data-hero-slider din pagina HTML.
 const HERO_SLIDES = {
   home: [
-    "assets/bun (3)-min.webp",
-    "assets/bun (4)-min.webp",
-    "assets/bun-min.webp",
+    "assets/optimized/bun-3-min-70a6a9e8-2560.webp",
+    "assets/optimized/bun-4-min-3ef7464b-2560.webp",
+    "assets/optimized/bun-min-e9b7cd20-2560.webp",
   ],
   "business-events": [
-    "assets/CorporateEvents-Slider1.webp",
-    "assets/CorporateEvents-Slider2.webp",
-    "assets/CorporateEvents-Slider3.webp",
+    "assets/optimized/corporateevents-slider1-e7f698b5-2560.webp",
+    "assets/optimized/corporateevents-slider2-c27f59a1-2560.webp",
+    "assets/optimized/corporateevents-slider3-5e3150dd-2077.webp",
   ],
   "marketing-pr": [
-    "assets/Marketing&PR-Slider1.jpg",
-    "assets/Marketing&PR-Slider2.webp",
-    "assets/Marketing&PR-Slider3.webp",
+    "assets/optimized/marketing-pr-slider1-b618afd9-2560.webp",
+    "assets/optimized/marketing-pr-slider2-d1b9048a-2048.webp",
+    "assets/optimized/marketing-pr-slider3-9190329a-2560.webp",
   ],
   teambuilding: [
-    "assets/TeamBuilding-Slider1.webp",
-    "assets/TeamBuilding-Slider2.webp",
-    "assets/TeamBuilding-Slider3.webp",
+    "assets/optimized/teambuilding-slider1-6f95e071-2560.webp",
+    "assets/optimized/teambuilding-slider2-4e8704c1-2560.webp",
+    "assets/optimized/teambuilding-slider3-dd5a6d87-2560.webp",
   ],
   incentives: [
-    "assets/Incentives-Slider1.webp",
-    "assets/AB0A9352.jpg",
-    "assets/Total & Napoca Rally Academy-0006.jpg",
+    "assets/optimized/incentives-slider1-fb0b7b84-2560.webp",
+    "assets/optimized/ab0a9352-a9fda31a-2560.webp",
+    "assets/optimized/total-napoca-rally-academy-0006-848b28ed-2560.webp",
   ],
   "ab-experiences": [
-    "assets/ABExperience-Slider1.webp",
-    "assets/ABExperience-Slider2.webp",
-    "assets/ABExperience-Slider3.webp",
+    "assets/optimized/abexperience-slider1-449546b8-2560.webp",
+    "assets/optimized/abexperience-slider2-44b25043-2560.webp",
+    "assets/optimized/abexperience-slider3-99dd3603-2560.webp",
   ],
   "business-travel": [
-    "assets/BusinessTravelManagement-Slider1.webp",
-    "assets/BusinessTravelManagement-Slider2.webp",
-    "assets/BusinessTravelManagement-Slider3.webp",
+    "assets/optimized/businesstravelmanagement-slider1-26606f39-2560.webp",
+    "assets/optimized/businesstravelmanagement-slider2-6e605338-2560.webp",
+    "assets/optimized/businesstravelmanagement-slider3-3c736e6d-2560.webp",
   ],
   "business-travel-management": [
-    "assets/BusinessTravelManagement-Slider1.webp",
-    "assets/BusinessTravelManagement-Slider2.webp",
-    "assets/BusinessTravelManagement-Slider3.webp",
+    "assets/optimized/businesstravelmanagement-slider1-26606f39-2560.webp",
+    "assets/optimized/businesstravelmanagement-slider2-6e605338-2560.webp",
+    "assets/optimized/businesstravelmanagement-slider3-3c736e6d-2560.webp",
   ],
   "leisure-travel": [
-    "assets/bun (3)-min.webp",
-    "assets/bun (4)-min.webp",
-    "assets/bun-min.webp",
+    "assets/optimized/bun-3-min-70a6a9e8-2560.webp",
+    "assets/optimized/bun-4-min-3ef7464b-2560.webp",
+    "assets/optimized/bun-min-e9b7cd20-2560.webp",
   ],
   "exclusive-leisure": [
-    "assets/aLeisure slider 1.webp",
-    "assets/aLeisure Slider 2.webp",
-    "assets/aLeisure Slider 3.webp",
+    "assets/optimized/aleisure-slider-1-c3bf08ae-2560.webp",
+    "assets/optimized/aleisure-slider-2-a394ef11-2560.webp",
+    "assets/optimized/aleisure-slider-3-dc1a9531-2481.webp",
   ],
   service: [
-    "assets/CorporateEvents-Slider1.webp",
-    "assets/CorporateEvents-Slider2.webp",
-    "assets/CorporateEvents-Slider3.webp",
+    "assets/optimized/corporateevents-slider1-e7f698b5-2560.webp",
+    "assets/optimized/corporateevents-slider2-c27f59a1-2560.webp",
+    "assets/optimized/corporateevents-slider3-5e3150dd-2077.webp",
   ],
 };
 
@@ -76,15 +76,19 @@ document.addEventListener("DOMContentLoaded", function () {
     let current = 0;
     let showingA = true;
 
-    layerA.style.backgroundImage = `url("${images[0]}")`;
-    layerB.style.backgroundImage = `url("${images[1] || images[0]}")`;
+    const sourceFor = (index) => window.AvantMedia
+      ? window.AvantMedia.background(images[index], hero)
+      : images[index];
+
+    layerA.style.backgroundImage = `url("${sourceFor(0)}")`;
+    layerB.style.backgroundImage = `url("${sourceFor(images[1] ? 1 : 0)}")`;
 
     function changeSlide() {
       const next = (current + 1) % images.length;
       const activeLayer = showingA ? layerA : layerB;
       const nextLayer = showingA ? layerB : layerA;
 
-      nextLayer.style.backgroundImage = `url("${images[next]}")`;
+      nextLayer.style.backgroundImage = `url("${sourceFor(next)}")`;
 
       activeLayer.classList.remove("active");
       nextLayer.classList.add("active");
@@ -96,6 +100,16 @@ document.addEventListener("DOMContentLoaded", function () {
     if (images.length > 1) {
       setInterval(changeSlide, intervalTime);
     }
+
+    // Re-evaluate only the source resolution; preserve slide timing and transitions.
+    let resizeFrame = 0;
+    window.addEventListener('resize', () => {
+      cancelAnimationFrame(resizeFrame);
+      resizeFrame = requestAnimationFrame(() => {
+        const activeLayer = showingA ? layerA : layerB;
+        activeLayer.style.backgroundImage = `url("${sourceFor(current)}")`;
+      });
+    }, { passive: true });
   }
 
   document.querySelectorAll("[data-hero-slider]").forEach(function (hero) {

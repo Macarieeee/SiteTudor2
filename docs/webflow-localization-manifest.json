@@ -1,0 +1,958 @@
+[
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_A8s52Hs.woff2",
+    "local": "assets/vendor/fonts/7cHpv4kjgoGqM7E_A8s52Hs.woff2",
+    "source_sha256": "fef1e3c39d06f701c21120978484610a6848dc357d1ec603421927d709016b10",
+    "local_sha256": "fef1e3c39d06f701c21120978484610a6848dc357d1ec603421927d709016b10",
+    "bytes": 7588,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_Ass52Hs.woff2",
+    "local": "assets/vendor/fonts/7cHpv4kjgoGqM7E_Ass52Hs.woff2",
+    "source_sha256": "122b24bc2a90b0abe189f5229768bf2e9ba641324fe2459b48850079625934f1",
+    "local_sha256": "122b24bc2a90b0abe189f5229768bf2e9ba641324fe2459b48850079625934f1",
+    "bytes": 14268,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_DMs5.woff2",
+    "local": "assets/vendor/fonts/7cHpv4kjgoGqM7E_DMs5.woff2",
+    "source_sha256": "b0a8ad37ac45f5fb22ced461576db72e44e295107aad7a9c8a7a4bad728fd03b",
+    "local_sha256": "b0a8ad37ac45f5fb22ced461576db72e44e295107aad7a9c8a7a4bad728fd03b",
+    "bytes": 22196,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E30-8s51os.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E30-8s51os.woff2",
+    "source_sha256": "4b52ddd4836b592df0e4832b8286956883cdc651b015126bdd18f184b7f90cc3",
+    "local_sha256": "4b52ddd4836b592df0e4832b8286956883cdc651b015126bdd18f184b7f90cc3",
+    "bytes": 22772,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E30-8s6FospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E30-8s6FospT4.woff2",
+    "source_sha256": "d9bb523921d15e2b3fca0b22860af8b6f4a878a54c0bddd7c522588988253943",
+    "local_sha256": "d9bb523921d15e2b3fca0b22860af8b6f4a878a54c0bddd7c522588988253943",
+    "bytes": 7896,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E30-8s6VospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E30-8s6VospT4.woff2",
+    "source_sha256": "b7f099c421968b583734bc631e6706bff8fc23908112a219f5f0e37f59b03b32",
+    "local_sha256": "b7f099c421968b583734bc631e6706bff8fc23908112a219f5f0e37f59b03b32",
+    "bytes": 14968,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3_-gs51os.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3_-gs51os.woff2",
+    "source_sha256": "cd759df8ef9efc98fee14307b4eb5ba27f08b1f8f2f3ad2872432e25c89907a8",
+    "local_sha256": "cd759df8ef9efc98fee14307b4eb5ba27f08b1f8f2f3ad2872432e25c89907a8",
+    "bytes": 22008,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3_-gs6FospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3_-gs6FospT4.woff2",
+    "source_sha256": "ba426fe513fa9e7e053ae6cf15132bb0ee3a076c634d0a02a0d221c66d74ea5e",
+    "local_sha256": "ba426fe513fa9e7e053ae6cf15132bb0ee3a076c634d0a02a0d221c66d74ea5e",
+    "bytes": 7668,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3_-gs6VospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3_-gs6VospT4.woff2",
+    "source_sha256": "3facdf66b60778c7e64693013be7799e6686b2488dad65525b4036e211ab03e0",
+    "local_sha256": "3facdf66b60778c7e64693013be7799e6686b2488dad65525b4036e211ab03e0",
+    "bytes": 14416,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3j-ws51os.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3j-ws51os.woff2",
+    "source_sha256": "6f5d995ccc4d8ffd9e8cb4c303fc1f3646d6c62d40269ef59463332f12d5b897",
+    "local_sha256": "6f5d995ccc4d8ffd9e8cb4c303fc1f3646d6c62d40269ef59463332f12d5b897",
+    "bytes": 22368,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3j-ws6FospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3j-ws6FospT4.woff2",
+    "source_sha256": "a5441aef37e84a12c5ddc37b431f55bacb40fef97d245e9112ec422f85d6bd37",
+    "local_sha256": "a5441aef37e84a12c5ddc37b431f55bacb40fef97d245e9112ec422f85d6bd37",
+    "bytes": 7888,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3j-ws6VospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3j-ws6VospT4.woff2",
+    "source_sha256": "ff236c2a65201d5d0213138c1721fdc7075d5691e556fda9e0a129b826dd0a85",
+    "local_sha256": "ff236c2a65201d5d0213138c1721fdc7075d5691e556fda9e0a129b826dd0a85",
+    "bytes": 15076,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3p-ks51os.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3p-ks51os.woff2",
+    "source_sha256": "889347d7bc19d53d984a12f413457fbc8b3723757464cf514121534f626dc4db",
+    "local_sha256": "889347d7bc19d53d984a12f413457fbc8b3723757464cf514121534f626dc4db",
+    "bytes": 22076,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3p-ks6FospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3p-ks6FospT4.woff2",
+    "source_sha256": "b81915f6cf4c1a474646ebc88b85cb61e3ad7721d42168d9386d89a86a2d86ae",
+    "local_sha256": "b81915f6cf4c1a474646ebc88b85cb61e3ad7721d42168d9386d89a86a2d86ae",
+    "bytes": 7488,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3p-ks6VospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3p-ks6VospT4.woff2",
+    "source_sha256": "5d396229b78ff1a9abba40931592ce7dd5b67c63ec6137d3a7a165b2356e903e",
+    "local_sha256": "5d396229b78ff1a9abba40931592ce7dd5b67c63ec6137d3a7a165b2356e903e",
+    "bytes": 14224,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3q-0s51os.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3q-0s51os.woff2",
+    "source_sha256": "231d487a993e28bc5567c2be8da48acd8e0a209891c11448491eab45db0f8d7c",
+    "local_sha256": "231d487a993e28bc5567c2be8da48acd8e0a209891c11448491eab45db0f8d7c",
+    "bytes": 22976,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3q-0s6FospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3q-0s6FospT4.woff2",
+    "source_sha256": "dccc9bb5cc1035edaf1420572012f17b6d6a315ac900d97195035e3ac005c786",
+    "local_sha256": "dccc9bb5cc1035edaf1420572012f17b6d6a315ac900d97195035e3ac005c786",
+    "bytes": 7912,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3q-0s6VospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3q-0s6VospT4.woff2",
+    "source_sha256": "1647a6cc123594599e459587d251f034e2f28bac2fec980bd0933c3ad13ce5e8",
+    "local_sha256": "1647a6cc123594599e459587d251f034e2f28bac2fec980bd0933c3ad13ce5e8",
+    "bytes": 15100,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4s51os.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3t-4s51os.woff2",
+    "source_sha256": "2d797dd8b35dcb3413e1af9d7052b3f4f8c341a147cdcb01f4f06af80db53289",
+    "local_sha256": "2d797dd8b35dcb3413e1af9d7052b3f4f8c341a147cdcb01f4f06af80db53289",
+    "bytes": 22788,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4s6FospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3t-4s6FospT4.woff2",
+    "source_sha256": "73b48c8588dc2bf62ee6c47f6e5d3074dd4098e1cc3f9082752f0d5776097d66",
+    "local_sha256": "73b48c8588dc2bf62ee6c47f6e5d3074dd4098e1cc3f9082752f0d5776097d66",
+    "bytes": 7848,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4s6VospT4.woff2",
+    "local": "assets/vendor/fonts/7cHqv4kjgoGqM7E3t-4s6VospT4.woff2",
+    "source_sha256": "88c786d5fa8700a201615bc7b8ede09d209ec5d08cc3dd0a30ea1c4baff3476f",
+    "local_sha256": "88c786d5fa8700a201615bc7b8ede09d209ec5d08cc3dd0a30ea1c4baff3476f",
+    "bytes": 14836,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/barlow.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPDcZTIAOhVxoMyOr9n_E7ffBzCGIVzY4SY.woff2",
+    "local": "assets/vendor/fonts/NaPDcZTIAOhVxoMyOr9n_E7ffBzCGIVzY4SY.woff2",
+    "source_sha256": "99cebfd10359dddb7912c59b84fcd1fcef078235e36530aae3e267046943eb17",
+    "local_sha256": "99cebfd10359dddb7912c59b84fcd1fcef078235e36530aae3e267046943eb17",
+    "bytes": 6776,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/titillium-web.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPDcZTIAOhVxoMyOr9n_E7ffBzCGItzYw.woff2",
+    "local": "assets/vendor/fonts/NaPDcZTIAOhVxoMyOr9n_E7ffBzCGItzYw.woff2",
+    "source_sha256": "f356ff5613e1b6789a47ae3bd6b72fa6fb61d44493811bcb758fb4229b7a8bcb",
+    "local_sha256": "f356ff5613e1b6789a47ae3bd6b72fa6fb61d44493811bcb758fb4229b7a8bcb",
+    "bytes": 12116,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/titillium-web.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPDcZTIAOhVxoMyOr9n_E7ffEDBGIVzY4SY.woff2",
+    "local": "assets/vendor/fonts/NaPDcZTIAOhVxoMyOr9n_E7ffEDBGIVzY4SY.woff2",
+    "source_sha256": "3fe189a0cc2445983db1f290cc5d8e372370d19df2afb08b90335b462f2cb867",
+    "local_sha256": "3fe189a0cc2445983db1f290cc5d8e372370d19df2afb08b90335b462f2cb867",
+    "bytes": 5524,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/titillium-web.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPDcZTIAOhVxoMyOr9n_E7ffEDBGItzYw.woff2",
+    "local": "assets/vendor/fonts/NaPDcZTIAOhVxoMyOr9n_E7ffEDBGItzYw.woff2",
+    "source_sha256": "c04d7e94b56f110ceb18160aaede8f789c7d8d32740cf74b10ad24d304e6fde8",
+    "local_sha256": "c04d7e94b56f110ceb18160aaede8f789c7d8d32740cf74b10ad24d304e6fde8",
+    "bytes": 10456,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/titillium-web.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPDcZTIAOhVxoMyOr9n_E7ffGjEGIVzY4SY.woff2",
+    "local": "assets/vendor/fonts/NaPDcZTIAOhVxoMyOr9n_E7ffGjEGIVzY4SY.woff2",
+    "source_sha256": "8ccfbc73fa0c94bd811555dcac4976dca728e18bb9429ddf6d6e0b54f355577f",
+    "local_sha256": "8ccfbc73fa0c94bd811555dcac4976dca728e18bb9429ddf6d6e0b54f355577f",
+    "bytes": 6840,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/titillium-web.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPDcZTIAOhVxoMyOr9n_E7ffGjEGItzYw.woff2",
+    "local": "assets/vendor/fonts/NaPDcZTIAOhVxoMyOr9n_E7ffGjEGItzYw.woff2",
+    "source_sha256": "b6287de6fc5553c57520eedd963a16b66f3c192a2c65916243a0a92a8e0e8a8f",
+    "local_sha256": "b6287de6fc5553c57520eedd963a16b66f3c192a2c65916243a0a92a8e0e8a8f",
+    "bytes": 12408,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/titillium-web.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPDcZTIAOhVxoMyOr9n_E7ffHjDGIVzY4SY.woff2",
+    "local": "assets/vendor/fonts/NaPDcZTIAOhVxoMyOr9n_E7ffHjDGIVzY4SY.woff2",
+    "source_sha256": "ecacf58d7980d1446d142077950407cee02f6e7ec3b6c914a5cbbaedce0a9b60",
+    "local_sha256": "ecacf58d7980d1446d142077950407cee02f6e7ec3b6c914a5cbbaedce0a9b60",
+    "bytes": 6676,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/titillium-web.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPDcZTIAOhVxoMyOr9n_E7ffHjDGItzYw.woff2",
+    "local": "assets/vendor/fonts/NaPDcZTIAOhVxoMyOr9n_E7ffHjDGItzYw.woff2",
+    "source_sha256": "9e3162d81ed6681322ab34791660f1b45c79945197e7a7dbb217005b2926caf4",
+    "local_sha256": "9e3162d81ed6681322ab34791660f1b45c79945197e7a7dbb217005b2926caf4",
+    "bytes": 11732,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/titillium-web.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPecZTIAOhVxoMyOr9n_E7fdM3mDbRS.woff2",
+    "local": "assets/vendor/fonts/NaPecZTIAOhVxoMyOr9n_E7fdM3mDbRS.woff2",
+    "source_sha256": "ecd15a1dce7380c9d4af38ee3dc9bcc4fcd53101040d88abd7ea98968938120c",
+    "local_sha256": "ecd15a1dce7380c9d4af38ee3dc9bcc4fcd53101040d88abd7ea98968938120c",
+    "bytes": 6820,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/titillium-web.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPecZTIAOhVxoMyOr9n_E7fdMPmDQ.woff2",
+    "local": "assets/vendor/fonts/NaPecZTIAOhVxoMyOr9n_E7fdMPmDQ.woff2",
+    "source_sha256": "861b80b49d2a634d8746e2e45c672309d9ba69a2fdd95da2af034d7a1d09b3f9",
+    "local_sha256": "861b80b49d2a634d8746e2e45c672309d9ba69a2fdd95da2af034d7a1d09b3f9",
+    "bytes": 12344,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/titillium-web.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/materialicons/v145/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2",
+    "local": "assets/vendor/fonts/flUhRq6tzZclQEJ-Vdg-IuiaDsNc.woff2",
+    "source_sha256": "8265f64786397d6b832d1ca0aafdf149ad84e72759fffa9f7272e91a0fb015d1",
+    "local_sha256": "8265f64786397d6b832d1ca0aafdf149ad84e72759fffa9f7272e91a0fb015d1",
+    "bytes": 128352,
+    "license": "Apache-2.0; license copy: assets/vendor/fonts/licenses/material-icons.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/leaguespartan/v15/kJEqBuEW6A0lliaV_m88ja5TwvZ-LZmFDA.woff2",
+    "local": "assets/vendor/fonts/kJEqBuEW6A0lliaV_m88ja5TwvZ-LZmFDA.woff2",
+    "source_sha256": "39f5433a75963d1b499360005d58e95ad96d07ed152be6f15dda11b6d5e88f8d",
+    "local_sha256": "39f5433a75963d1b499360005d58e95ad96d07ed152be6f15dda11b6d5e88f8d",
+    "bytes": 20096,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/league-spartan.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/leaguespartan/v15/kJEqBuEW6A0lliaV_m88ja5TwvZ_LZmFDA.woff2",
+    "local": "assets/vendor/fonts/kJEqBuEW6A0lliaV_m88ja5TwvZ_LZmFDA.woff2",
+    "source_sha256": "e487f86cfc8ceb642457ec867744504b22b02458181aaa3dfda56f1b92ed864f",
+    "local_sha256": "e487f86cfc8ceb642457ec867744504b22b02458181aaa3dfda56f1b92ed864f",
+    "bytes": 8512,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/league-spartan.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/leaguespartan/v15/kJEqBuEW6A0lliaV_m88ja5TwvZwLZk.woff2",
+    "local": "assets/vendor/fonts/kJEqBuEW6A0lliaV_m88ja5TwvZwLZk.woff2",
+    "source_sha256": "7d843a9fa4dcd050da68405d9093f8ab8298f8f60a97155e85ab84c9ed3040e2",
+    "local_sha256": "7d843a9fa4dcd050da68405d9093f8ab8298f8f60a97155e85ab84c9ed3040e2",
+    "bytes": 24020,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/league-spartan.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKnZrc3Hgbbcjq75U4uslyuy4kn0qNXaxMICA.woff2",
+    "local": "assets/vendor/fonts/kmKnZrc3Hgbbcjq75U4uslyuy4kn0qNXaxMICA.woff2",
+    "source_sha256": "8f7537ce3a6c1c0d0e93a9530432df13953312d378713a059e9a6cf0d0cde8b9",
+    "local_sha256": "8f7537ce3a6c1c0d0e93a9530432df13953312d378713a059e9a6cf0d0cde8b9",
+    "bytes": 35468,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/libre-baskerville.txt"
+  },
+  {
+    "original": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKnZrc3Hgbbcjq75U4uslyuy4kn0qNZaxM.woff2",
+    "local": "assets/vendor/fonts/kmKnZrc3Hgbbcjq75U4uslyuy4kn0qNZaxM.woff2",
+    "source_sha256": "22219fb90e3b9bd28debd1825fe8d9a0154a0e31f8b3fa601ac1a0a5aa5e6d1b",
+    "local_sha256": "22219fb90e3b9bd28debd1825fe8d9a0154a0e31f8b3fa601ac1a0a5aa5e6d1b",
+    "bytes": 33872,
+    "license": "OFL-1.1; license copy: assets/vendor/fonts/licenses/libre-baskerville.txt"
+  },
+  {
+    "original": "https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Barlow:wght@300;400;500;600;700;800;900&display=swap",
+    "local": "assets/vendor/fonts/leisure-fonts.css",
+    "source_sha256": "7ec011a1630769a9000c03026329159ff374ea2f585f7a2ef0a6f20321fff697",
+    "local_sha256": "318ae315addd306b950ff3a7cfed3b276a50c00757d4a983b3e02710753cfea1",
+    "bytes": 9410,
+    "license": "Google Fonts stylesheet for the listed open-license font families"
+  },
+  {
+    "original": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/OFL.txt",
+    "local": "assets/vendor/fonts/licenses/barlow.txt",
+    "source_sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+    "local_sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+    "bytes": 4377,
+    "license": "License text from upstream project"
+  },
+  {
+    "original": "https://raw.githubusercontent.com/google/fonts/main/ofl/leaguespartan/OFL.txt",
+    "local": "assets/vendor/fonts/licenses/league-spartan.txt",
+    "source_sha256": "41c9980cacc325ccd1afa6553bcae038cc6c74fa519aff60bacb99e3854292ce",
+    "local_sha256": "41c9980cacc325ccd1afa6553bcae038cc6c74fa519aff60bacb99e3854292ce",
+    "bytes": 4402,
+    "license": "License text from upstream project"
+  },
+  {
+    "original": "https://raw.githubusercontent.com/google/fonts/main/ofl/librebaskerville/OFL.txt",
+    "local": "assets/vendor/fonts/licenses/libre-baskerville.txt",
+    "source_sha256": "3624eddd4c8f8a908130a417ae7cd089c9da69899c4e0ca1a5217d0a6fae16fd",
+    "local_sha256": "3624eddd4c8f8a908130a417ae7cd089c9da69899c4e0ca1a5217d0a6fae16fd",
+    "bytes": 4542,
+    "license": "License text from upstream project"
+  },
+  {
+    "original": "https://raw.githubusercontent.com/google/material-design-icons/master/LICENSE",
+    "local": "assets/vendor/fonts/licenses/material-icons.txt",
+    "source_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+    "local_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+    "bytes": 11357,
+    "license": "License text from upstream project"
+  },
+  {
+    "original": "https://raw.githubusercontent.com/google/fonts/main/ofl/titilliumweb/OFL.txt",
+    "local": "assets/vendor/fonts/licenses/titillium-web.txt",
+    "source_sha256": "c0562e066174197902a4a10606673d189f067970ef89c6013943b9cf182aadbc",
+    "local_sha256": "c0562e066174197902a4a10606673d189f067970ef89c6013943b9cf182aadbc",
+    "bytes": 4523,
+    "license": "License text from upstream project"
+  },
+  {
+    "original": "https://fonts.googleapis.com/css?family=Material+Icons:regular%7CBarlow:300,regular,500,600,700,800,900%7CTitillium+Web:300,regular,600,700,900%7CLibre+Baskerville:regular,700%7CLeague+Spartan:200,300,regular,500,600,700,800,900",
+    "local": "assets/vendor/fonts/site-fonts.css",
+    "source_sha256": "6370d5aec53a33737d1c501c2150de6fc276e011a83c7f35dfe6a5e7b75a6916",
+    "local_sha256": "b4a0c7575458448716c07c2790411189a472ad22481b5a284e7759002ec03084",
+    "bytes": 21884,
+    "license": "Google Fonts stylesheet for the listed open-license font families"
+  },
+  {
+    "original": "https://raw.githubusercontent.com/jquery/jquery/3.5.1/LICENSE.txt",
+    "local": "assets/vendor/jquery/LICENSE.txt",
+    "source_sha256": "1ff603118efdb313799567cb4a408594954384f40843ca6f29c596f5b1f8907d",
+    "local_sha256": "1ff603118efdb313799567cb4a408594954384f40843ca6f29c596f5b1f8907d",
+    "bytes": 1095,
+    "license": "MIT; license copy: assets/vendor/jquery/LICENSE.txt"
+  },
+  {
+    "original": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=67d1a26598ed21d474e1dc9e",
+    "local": "assets/vendor/jquery/jquery-3.5.1.min.dc5e7f18c8.js",
+    "source_sha256": "f7f6a5894f1d19ddad6fa392b2ece2c5e578cbf7da4ea805b6885eb6985b6e3d",
+    "local_sha256": "f7f6a5894f1d19ddad6fa392b2ece2c5e578cbf7da4ea805b6885eb6985b6e3d",
+    "bytes": 89476,
+    "license": "MIT; license copy: assets/vendor/jquery/LICENSE.txt"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/css/devflow-nx.webflow.dc9713a53.min.css",
+    "local": "assets/vendor/webflow/devflow-nx.webflow.dc9713a53.min.css",
+    "source_sha256": "947bb6de045a5e73d55963592d33060d26f17cadd7c72fd99f86652a65873079",
+    "local_sha256": "442746115c6735ee151c6d1e0cbe34ced8b97779ae87f974a82e338c40658e6f",
+    "bytes": 104304,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/66e7f4c59572369a92923b9b/66efd033b53c1e60b7a5566c_Subtract.png",
+    "local": "assets/vendor/webflow/media/66efd033b53c1e60b7a5566c_Subtract.png",
+    "source_sha256": "6105691df50903b38a036c3ef5aeb3303be1fd4bd591d5abf67c71787c09c921",
+    "local_sha256": "6105691df50903b38a036c3ef5aeb3303be1fd4bd591d5abf67c71787c09c921",
+    "bytes": 425,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/66e7f4c59572369a92923b9b/66efd0515d7aed0f392b373f_Frame%2040.png",
+    "local": "assets/vendor/webflow/media/66efd0515d7aed0f392b373f_Frame-40.png",
+    "source_sha256": "23cf3aa26ff99c464b2358e71d230959efac705b4ddb69cc9a3f928a90079fd6",
+    "local_sha256": "23cf3aa26ff99c464b2358e71d230959efac705b4ddb69cc9a3f928a90079fd6",
+    "bytes": 2746,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/66f00efc0ba3b86a13792a55/67019c8b04eaa154e0c3c3e2_toa-heftiba-4xe-yVFJCvw-unsplash.jpg",
+    "local": "assets/vendor/webflow/media/67019c8b04eaa154e0c3c3e2_toa-heftiba-4xe-yVFJCvw-unsplash.jpg",
+    "source_sha256": "9f31c5b39a692858c88733f31ba2311c6a5a41183a43bd5630df290645ca4105",
+    "local_sha256": "9f31c5b39a692858c88733f31ba2311c6a5a41183a43bd5630df290645ca4105",
+    "bytes": 892279,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/66f00efc0ba3b86a13792a55/670986e0bd0d3ce4f76c9b1e_phone-call.png",
+    "local": "assets/vendor/webflow/media/670986e0bd0d3ce4f76c9b1e_phone-call.png",
+    "source_sha256": "ee7626882a644faf33fa4eaa17f6a3af4fe05c306122c273ccedfda002726d34",
+    "local_sha256": "ee7626882a644faf33fa4eaa17f6a3af4fe05c306122c273ccedfda002726d34",
+    "bytes": 1102,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/66f00efc0ba3b86a13792a55/670986fc5367ac417cc662ec_email%20(3).png",
+    "local": "assets/vendor/webflow/media/670986fc5367ac417cc662ec_email-3-.png",
+    "source_sha256": "bb6d4581e385006dda06ebfa1862946756619da24104458d7c39c37779384487",
+    "local_sha256": "bb6d4581e385006dda06ebfa1862946756619da24104458d7c39c37779384487",
+    "bytes": 1071,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/6769a691d690a8acc66b4f4b/6769a691d690a8acc66b4f81_Ellipse%203.avif",
+    "local": "assets/vendor/webflow/media/6769a691d690a8acc66b4f81_Ellipse-3.avif",
+    "source_sha256": "e89bcf85ad39aa4718579c9bc3d8070bf23eaffce53c330fe98be2224fe5f9f4",
+    "local_sha256": "e89bcf85ad39aa4718579c9bc3d8070bf23eaffce53c330fe98be2224fe5f9f4",
+    "bytes": 1859,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/6769a691d690a8acc66b4f4b/6769a691d690a8acc66b4f84_Ellipse%202.avif",
+    "local": "assets/vendor/webflow/media/6769a691d690a8acc66b4f84_Ellipse-2.avif",
+    "source_sha256": "971e96d798391c7fdcdc25e7aa7457903da6f508130206d61849a812c7d18e5b",
+    "local_sha256": "971e96d798391c7fdcdc25e7aa7457903da6f508130206d61849a812c7d18e5b",
+    "bytes": 1859,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/6769a691d690a8acc66b4f4b/6769a691d690a8acc66b4fd1_Ellipse%204.avif",
+    "local": "assets/vendor/webflow/media/6769a691d690a8acc66b4fd1_Ellipse-4.avif",
+    "source_sha256": "ccc95c58bba7a0a304cbf30a35f4cd15c10f670d4ee99ecfd0151ce6dcba4597",
+    "local_sha256": "ccc95c58bba7a0a304cbf30a35f4cd15c10f670d4ee99ecfd0151ce6dcba4597",
+    "bytes": 1950,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dcc9_Group%2027181.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dcc9_Group-27181.png",
+    "source_sha256": "f1bdbf5d8643ed536d7fdfb4f9da43413daf81ce91c3d64cf9f60f24f6c36f6c",
+    "local_sha256": "f1bdbf5d8643ed536d7fdfb4f9da43413daf81ce91c3d64cf9f60f24f6c36f6c",
+    "bytes": 726,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dcda_Frame%20(1).svg",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dcda_Frame-1-.svg",
+    "source_sha256": "a6f33ced131825735d38da32071493c569110fb602888c4349aa91ee95114074",
+    "local_sha256": "a6f33ced131825735d38da32071493c569110fb602888c4349aa91ee95114074",
+    "bytes": 265,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dcdb_Frame.svg",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dcdb_Frame.svg",
+    "source_sha256": "79df30fad9e4bbf576f9f04a6920f3fa51795062c68b4795d8b20795ed0745ab",
+    "local_sha256": "79df30fad9e4bbf576f9f04a6920f3fa51795062c68b4795d8b20795ed0745ab",
+    "bytes": 258,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dcf7_Group%2027169%20(1).avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dcf7_Group-27169-1-.avif",
+    "source_sha256": "ad44affac422c4572b68277b325ddc258da5db6f21f339a4c5e621380d56aa47",
+    "local_sha256": "ad44affac422c4572b68277b325ddc258da5db6f21f339a4c5e621380d56aa47",
+    "bytes": 386014,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd00_logo-tate.svg",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd00_logo-tate.svg",
+    "source_sha256": "88793f7f7e4e9848299bc42b88db4e2bc0d82b81b442092e46b5fecdb3eb3497",
+    "local_sha256": "88793f7f7e4e9848299bc42b88db4e2bc0d82b81b442092e46b5fecdb3eb3497",
+    "bytes": 10206,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd10_Vector.avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd10_Vector.avif",
+    "source_sha256": "8246d9009a6049e05798b8aace5fa32e66ab81c0def0374199e6ed959be46275",
+    "local_sha256": "8246d9009a6049e05798b8aace5fa32e66ab81c0def0374199e6ed959be46275",
+    "bytes": 796,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd29_Group%2027180.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd29_Group-27180.png",
+    "source_sha256": "562532ba49b829ac7f640e1be0d9b5dec21fea82047b82506f44680bee5efc88",
+    "local_sha256": "562532ba49b829ac7f640e1be0d9b5dec21fea82047b82506f44680bee5efc88",
+    "bytes": 432,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd5d_Branding.avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd5d_Branding.avif",
+    "source_sha256": "7b097a441677aa645ebb26e7266ae6453863f6c2d1955b7191d1f4edc835cc2a",
+    "local_sha256": "7b097a441677aa645ebb26e7266ae6453863f6c2d1955b7191d1f4edc835cc2a",
+    "bytes": 69600,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd6b_7770.avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd6b_7770.avif",
+    "source_sha256": "12e6b8c7ab00a631b495c9379ea1f043e44d572d4dbe9e2304db918454c6878f",
+    "local_sha256": "12e6b8c7ab00a631b495c9379ea1f043e44d572d4dbe9e2304db918454c6878f",
+    "bytes": 24436,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd6d_toa-heftiba-4xe-yVFJCvw-unsplash.avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd6d_toa-heftiba-4xe-yVFJCvw-unsplash.avif",
+    "source_sha256": "44643610b6ea69134af04662d9a9895f458ae6fb08f05cdee135ab2dd7a47df9",
+    "local_sha256": "44643610b6ea69134af04662d9a9895f458ae6fb08f05cdee135ab2dd7a47df9",
+    "bytes": 282762,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd7d_adolfo-felix-PG8NyM_Mcts-unsplash-p-1080.jpg",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd7d_adolfo-felix-PG8NyM_Mcts-unsplash-p-1080.jpg",
+    "source_sha256": "246a7d3328032b77a2262efd37990ed202da8f0fd1fc81bf0c67ee71a10c9dd4",
+    "local_sha256": "246a7d3328032b77a2262efd37990ed202da8f0fd1fc81bf0c67ee71a10c9dd4",
+    "bytes": 92269,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd7d_adolfo-felix-PG8NyM_Mcts-unsplash-p-1600.jpg",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd7d_adolfo-felix-PG8NyM_Mcts-unsplash-p-1600.jpg",
+    "source_sha256": "c003eb5deabd9d35f8c4450116fe5a23fc107025ab96752fae561711020dc12c",
+    "local_sha256": "c003eb5deabd9d35f8c4450116fe5a23fc107025ab96752fae561711020dc12c",
+    "bytes": 172631,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd7d_adolfo-felix-PG8NyM_Mcts-unsplash-p-500.jpg",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd7d_adolfo-felix-PG8NyM_Mcts-unsplash-p-500.jpg",
+    "source_sha256": "7350a4f90bd170523303b31306716d7bb321a1803de58c77a775786e47b856cd",
+    "local_sha256": "7350a4f90bd170523303b31306716d7bb321a1803de58c77a775786e47b856cd",
+    "bytes": 27863,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd7d_adolfo-felix-PG8NyM_Mcts-unsplash-p-800.jpg",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd7d_adolfo-felix-PG8NyM_Mcts-unsplash-p-800.jpg",
+    "source_sha256": "04db625e978b94e5a5c2f43c7de1e20ad29104099b192f0c057fe7991df396b4",
+    "local_sha256": "04db625e978b94e5a5c2f43c7de1e20ad29104099b192f0c057fe7991df396b4",
+    "bytes": 57757,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd7d_adolfo-felix-PG8NyM_Mcts-unsplash.jpg",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd7d_adolfo-felix-PG8NyM_Mcts-unsplash.jpg",
+    "source_sha256": "7a31311ef337956e8c8b934dc282499ac05c9399ceeb366f95fd5a45c108cffc",
+    "local_sha256": "7a31311ef337956e8c8b934dc282499ac05c9399ceeb366f95fd5a45c108cffc",
+    "bytes": 338540,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd87_162638.avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd87_162638.avif",
+    "source_sha256": "d28fd669024bf2913a619ab42917312ad619aca7cc20f1d0a6223bd2f7b98860",
+    "local_sha256": "d28fd669024bf2913a619ab42917312ad619aca7cc20f1d0a6223bd2f7b98860",
+    "bytes": 19416,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dd89_677.avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dd89_677.avif",
+    "source_sha256": "465710b6ff5fadbb24e5361872d609efda306c9092031a15169eca64c04b0374",
+    "local_sha256": "465710b6ff5fadbb24e5361872d609efda306c9092031a15169eca64c04b0374",
+    "bytes": 17196,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dda3_88087.avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dda3_88087.avif",
+    "source_sha256": "b8a1ca561f677b96369c4f87a9f6b830e83e94a5ab9b749e10e4da64972d6504",
+    "local_sha256": "b8a1ca561f677b96369c4f87a9f6b830e83e94a5ab9b749e10e4da64972d6504",
+    "bytes": 25540,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddb5_seo-galaxy-zZ7J5qri6qY-unsplash%20(1).avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddb5_seo-galaxy-zZ7J5qri6qY-unsplash-1-.avif",
+    "source_sha256": "a3579efb5958a6bc269c9bdcd8fac9bb0587ae5a0fb3d9ff08670854f5fe463a",
+    "local_sha256": "a3579efb5958a6bc269c9bdcd8fac9bb0587ae5a0fb3d9ff08670854f5fe463a",
+    "bytes": 92064,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dde0_quote.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dde0_quote.png",
+    "source_sha256": "74d9a396acb464ad73efe17958b5a3786d9d3bfb6c2eb657fe78993a266a76f0",
+    "local_sha256": "74d9a396acb464ad73efe17958b5a3786d9d3bfb6c2eb657fe78993a266a76f0",
+    "bytes": 570,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dde1_Black%20Stars.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dde1_Black-Stars.png",
+    "source_sha256": "bb6509a79b65211ea29a7899ffba760631e4b04fd5e9bb95a245bfbc6866585f",
+    "local_sha256": "bb6509a79b65211ea29a7899ffba760631e4b04fd5e9bb95a245bfbc6866585f",
+    "bytes": 639,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dde2_White%20Stars.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dde2_White-Stars.png",
+    "source_sha256": "33331555654d5d233cfba60a65e6ae2ad2f36525e885ccc5a76a783af2c02c6d",
+    "local_sha256": "33331555654d5d233cfba60a65e6ae2ad2f36525e885ccc5a76a783af2c02c6d",
+    "bytes": 627,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddea_up-right-arrow.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddea_up-right-arrow.png",
+    "source_sha256": "c63ebdbf5c6af397d16cc21b9b3abac9c74708ba12ba858767e7eccdd294a245",
+    "local_sha256": "c63ebdbf5c6af397d16cc21b9b3abac9c74708ba12ba858767e7eccdd294a245",
+    "bytes": 404,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddec_facebook-app-symbol.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddec_facebook-app-symbol.png",
+    "source_sha256": "4b28ab0822cdfaa2a6ce3f6c3e30e1adb4f8b241b3d148913d93140f495c0f9f",
+    "local_sha256": "4b28ab0822cdfaa2a6ce3f6c3e30e1adb4f8b241b3d148913d93140f495c0f9f",
+    "bytes": 634,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1dded_instagram.avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1dded_instagram.avif",
+    "source_sha256": "bb8de2c5f4955069278d3233818d3d10045a71c8dfde80237c8750b7395256e8",
+    "local_sha256": "bb8de2c5f4955069278d3233818d3d10045a71c8dfde80237c8750b7395256e8",
+    "bytes": 1039,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddef_linkedin.avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddef_linkedin.avif",
+    "source_sha256": "b3c9dd5e2ad857d47c97ef0284b7b423d6515d9f6fbc14570c50a41821b04995",
+    "local_sha256": "b3c9dd5e2ad857d47c97ef0284b7b423d6515d9f6fbc14570c50a41821b04995",
+    "bytes": 776,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddf0_youtube.avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddf0_youtube.avif",
+    "source_sha256": "3e146bdeea136f2688bdb985b3ce36e996c563c340f9280d4dc4f478e681feb9",
+    "local_sha256": "3e146bdeea136f2688bdb985b3ce36e996c563c340f9280d4dc4f478e681feb9",
+    "bytes": 829,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddf2_send%20(1).avif",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddf2_send-1-.avif",
+    "source_sha256": "dc29028c06893a7d611c5f7ef25d154001a197545f2a34bef2dc9389b9dae168",
+    "local_sha256": "dc29028c06893a7d611c5f7ef25d154001a197545f2a34bef2dc9389b9dae168",
+    "bytes": 958,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddf3_email%20(4).png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddf3_email-4-.png",
+    "source_sha256": "57e66ce2a9ff4f4ed44cd76dba8aaf79deddce5da07b37a8cca2c18b5433823b",
+    "local_sha256": "57e66ce2a9ff4f4ed44cd76dba8aaf79deddce5da07b37a8cca2c18b5433823b",
+    "bytes": 701,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddf9_mail.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddf9_mail.png",
+    "source_sha256": "b450e292c77ccedfdf7d54c7a8055c03c5f4e4b0b592af05cff4b9310aaa7377",
+    "local_sha256": "b450e292c77ccedfdf7d54c7a8055c03c5f4e4b0b592af05cff4b9310aaa7377",
+    "bytes": 812,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddfa_building.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddfa_building.png",
+    "source_sha256": "95d3ef2c04cc93c3c159897e19ca0ebd397e25df2fe141fa7a7a6c3eefbaf7b7",
+    "local_sha256": "95d3ef2c04cc93c3c159897e19ca0ebd397e25df2fe141fa7a7a6c3eefbaf7b7",
+    "bytes": 749,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddfb_phone.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddfb_phone.png",
+    "source_sha256": "b0e733a764241a50aafc9cee6d6a881a2f2435c1f678e0b1e6f90c4e37921056",
+    "local_sha256": "b0e733a764241a50aafc9cee6d6a881a2f2435c1f678e0b1e6f90c4e37921056",
+    "bytes": 1044,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddfc_enterprise.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddfc_enterprise.png",
+    "source_sha256": "57c6893abb62079c490b03f531fee2f2e93dde9ae2a510b3282b1da0916467ee",
+    "local_sha256": "57c6893abb62079c490b03f531fee2f2e93dde9ae2a510b3282b1da0916467ee",
+    "bytes": 1526,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d1a26598ed21d474e1ddfd_diamond.png",
+    "local": "assets/vendor/webflow/media/67d1a26598ed21d474e1ddfd_diamond.png",
+    "source_sha256": "ad12a7469372636e773bd708a82d5ad4c1155e7236206883ebb78c8f966e7204",
+    "local_sha256": "ad12a7469372636e773bd708a82d5ad4c1155e7236206883ebb78c8f966e7204",
+    "bytes": 1543,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a8768591e4b1a3d07a8f/67d1aa3e25b5d01be3f49f3d_671135823b09af0de0de8c93_pexels-seven11nash-380769.jpeg",
+    "local": "assets/vendor/webflow/media/67d1aa3e25b5d01be3f49f3d_671135823b09af0de0de8c93_pexels-seven11nash-380769.jpeg",
+    "source_sha256": "f723d0e6731e1fd159dba7ff52145fc3c604191e3bb953304082960d67904f03",
+    "local_sha256": "f723d0e6731e1fd159dba7ff52145fc3c604191e3bb953304082960d67904f03",
+    "bytes": 165772,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a8768591e4b1a3d07a8f/67d1aa3e3c1a8934ca440a11_6711354aa195c84b1f6cf2df_pexels-janetrangdoan-1024248.jpeg",
+    "local": "assets/vendor/webflow/media/67d1aa3e3c1a8934ca440a11_6711354aa195c84b1f6cf2df_pexels-janetrangdoan-1024248.jpeg",
+    "source_sha256": "1df16445401e80aade76ff5ce968b36942b990f7ffdd7611d2af58cbb9a40f45",
+    "local_sha256": "1df16445401e80aade76ff5ce968b36942b990f7ffdd7611d2af58cbb9a40f45",
+    "bytes": 253154,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a8768591e4b1a3d07a8f/67d1aa3edecaf46818a4a096_671134cc7277163f129a5bb4_pexels-gk-kumawat-750014492-25537759.jpeg",
+    "local": "assets/vendor/webflow/media/67d1aa3edecaf46818a4a096_671134cc7277163f129a5bb4_pexels-gk-kumawat-750014492-25537759.jpeg",
+    "source_sha256": "84a7744360b2216e3c800d14ca8aa1b5e1c022568661a1f8d1f05063cd7d0d0a",
+    "local_sha256": "84a7744360b2216e3c800d14ca8aa1b5e1c022568661a1f8d1f05063cd7d0d0a",
+    "bytes": 165929,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a8768591e4b1a3d07a8f/67d1aea17ffc88cedd1a4960_66ff8a6f623a37bd731e1f26_66ff8a5e680f0e21d7a06f83_austin-distel-wD1LRb9OeEo-unsplash.jpeg",
+    "local": "assets/vendor/webflow/media/67d1aea17ffc88cedd1a4960_66ff8a6f623a37bd731e1f26_66ff8a5e680f0e21d7a06f83_austin-distel-wD1LRb9OeEo-unsplash.jpeg",
+    "source_sha256": "144a3afd344207e531b3027fa9a5088c22e71adc272c53a8160a6c6718b39770",
+    "local_sha256": "144a3afd344207e531b3027fa9a5088c22e71adc272c53a8160a6c6718b39770",
+    "bytes": 755561,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a8768591e4b1a3d07a8f/67d1aea2dd532020b317897f_66fd9c6149bcc121d3ef32c3_60511.jpeg",
+    "local": "assets/vendor/webflow/media/67d1aea2dd532020b317897f_66fd9c6149bcc121d3ef32c3_60511.jpeg",
+    "source_sha256": "63659cc4fc0547df6fd74cf5b7865f4c05f55492bcdcd190d0178abee62bfed4",
+    "local_sha256": "63659cc4fc0547df6fd74cf5b7865f4c05f55492bcdcd190d0178abee62bfed4",
+    "bytes": 920136,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d719d737dcc5f5a799cbd0_linkedin-sales-solutions-hrhjn6ZTgrM-unsplash.avif",
+    "local": "assets/vendor/webflow/media/67d719d737dcc5f5a799cbd0_linkedin-sales-solutions-hrhjn6ZTgrM-unsplash.avif",
+    "source_sha256": "6a70a3305b82916fd3fd730c38c548df0581780257c72d4cec35272e4335c577",
+    "local_sha256": "6a70a3305b82916fd3fd730c38c548df0581780257c72d4cec35272e4335c577",
+    "bytes": 28097,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d719d737dcc5f5a799cbd4_jose-losada-DyFjxmHt3Es-unsplash.avif",
+    "local": "assets/vendor/webflow/media/67d719d737dcc5f5a799cbd4_jose-losada-DyFjxmHt3Es-unsplash.avif",
+    "source_sha256": "829be76c063eafd6e341af9147d24ab9b46f629251a87afa4001e2169b05efd8",
+    "local_sha256": "829be76c063eafd6e341af9147d24ab9b46f629251a87afa4001e2169b05efd8",
+    "bytes": 24257,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d719d737dcc5f5a799cbe3_office-building%20(1).avif",
+    "local": "assets/vendor/webflow/media/67d719d737dcc5f5a799cbe3_office-building-1-.avif",
+    "source_sha256": "3197f87ab8411381e113ba6298a1375d7302f090120c8c3053e4f2aa79e3db1b",
+    "local_sha256": "3197f87ab8411381e113ba6298a1375d7302f090120c8c3053e4f2aa79e3db1b",
+    "bytes": 1116,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d719e3701fcafe221ce74c_7110.webp",
+    "local": "assets/vendor/webflow/media/67d719e3701fcafe221ce74c_7110.webp",
+    "source_sha256": "2994c5c697259897b449abe381cb19811ee32d55175ab42b9a3c1a0bab395ee2",
+    "local_sha256": "2994c5c697259897b449abe381cb19811ee32d55175ab42b9a3c1a0bab395ee2",
+    "bytes": 106788,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67d719e4701fcafe221ce755_4176.webp",
+    "local": "assets/vendor/webflow/media/67d719e4701fcafe221ce755_4176.webp",
+    "source_sha256": "6e23c22578ba04e3d731e178853e20e783903ee46b8baf1c3626bf80bcc16fde",
+    "local_sha256": "6e23c22578ba04e3d731e178853e20e783903ee46b8baf1c3626bf80bcc16fde",
+    "bytes": 216352,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67e006eec15c27d90e6468db_user.avif",
+    "local": "assets/vendor/webflow/media/67e006eec15c27d90e6468db_user.avif",
+    "source_sha256": "cc83b8f2be7dcdcc807938bf43a7c9bc30aa05a61be413f933f15aa07cac0592",
+    "local_sha256": "cc83b8f2be7dcdcc807938bf43a7c9bc30aa05a61be413f933f15aa07cac0592",
+    "bytes": 777,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67e006eec15c27d90e6468dd_email.png",
+    "local": "assets/vendor/webflow/media/67e006eec15c27d90e6468dd_email.png",
+    "source_sha256": "9d62d3db5acae61c099c5ab94d76e61e490389a308e4f2ab0662bebe0fda4124",
+    "local_sha256": "9d62d3db5acae61c099c5ab94d76e61e490389a308e4f2ab0662bebe0fda4124",
+    "bytes": 708,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67e006eec15c27d90e6468df_pen%20(1).png",
+    "local": "assets/vendor/webflow/media/67e006eec15c27d90e6468df_pen-1-.png",
+    "source_sha256": "998242dfb3aac0533e586cf9757b1436339d0bccf9e9ba25f15e9836dc6ef0a5",
+    "local_sha256": "998242dfb3aac0533e586cf9757b1436339d0bccf9e9ba25f15e9836dc6ef0a5",
+    "bytes": 616,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67e006eec15c27d90e6468e1_open-book.avif",
+    "local": "assets/vendor/webflow/media/67e006eec15c27d90e6468e1_open-book.avif",
+    "source_sha256": "9e9bc6289a0c4131729b5fbeb882439cd191f720eedc02770bd3ffb2d3749963",
+    "local_sha256": "9e9bc6289a0c4131729b5fbeb882439cd191f720eedc02770bd3ffb2d3749963",
+    "bytes": 886,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67e00a4f3bf3647ff1f2365b_Site%20Logo.svg",
+    "local": "assets/vendor/webflow/media/67e00a4f3bf3647ff1f2365b_Site-Logo.svg",
+    "source_sha256": "ee299554ad0fb6e83903cb7716d70cc9b9f69972204d84b528663c46110d02e7",
+    "local_sha256": "ee299554ad0fb6e83903cb7716d70cc9b9f69972204d84b528663c46110d02e7",
+    "bytes": 5346,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/67e06a90ebb5dc75c28b43f6_Logo%20MarketingFlow.svg",
+    "local": "assets/vendor/webflow/media/67e06a90ebb5dc75c28b43f6_Logo-MarketingFlow.svg",
+    "source_sha256": "6f744df43c514893479df96949a4fadbbd59be483f885963fddfcc671beffdab",
+    "local_sha256": "6f744df43c514893479df96949a4fadbbd59be483f885963fddfcc671beffdab",
+    "bytes": 5346,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "inline data URI in https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/css/devflow-nx.webflow.dc9713a53.min.css",
+    "local": "assets/vendor/webflow/media/control-0fb2e8b23bdb.svg",
+    "local_sha256": "0fb2e8b23bdb49bff70b5f85c7c647eddd6341bef2428623a11bfd3b76f4a99d",
+    "bytes": 208,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "inline data URI in https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/css/devflow-nx.webflow.dc9713a53.min.css",
+    "local": "assets/vendor/webflow/media/control-558d0b8a45e3.svg",
+    "local_sha256": "558d0b8a45e34db0e020c90bc769efc7c687945578fb464dc1d9142e6023410a",
+    "bytes": 233,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "inline data URI in https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/css/devflow-nx.webflow.dc9713a53.min.css",
+    "local": "assets/vendor/webflow/media/control-d54724e4dbd9.svg",
+    "local_sha256": "d54724e4dbd9528a27b5e647de20df3277dc6129bd3cf1ad3eb06fc784fb08e3",
+    "bytes": 213,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-icon-d2.89e12c322e.svg",
+    "local": "assets/vendor/webflow/media/webflow-badge-icon-d2.89e12c322e.svg",
+    "source_sha256": "00f45354c11a12591485977633a0e03952cdf1ff2de403e10ec846db8cc508a9",
+    "local_sha256": "00f45354c11a12591485977633a0e03952cdf1ff2de403e10ec846db8cc508a9",
+    "bytes": 421,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-text-d2.c82cec3b78.svg",
+    "local": "assets/vendor/webflow/media/webflow-badge-text-d2.c82cec3b78.svg",
+    "source_sha256": "3202cb640fada345ab99415bd087f28e6fea1c3009dba51d183cc37bce036cd7",
+    "local_sha256": "3202cb640fada345ab99415bd087f28e6fea1c3009dba51d183cc37bce036cd7",
+    "bytes": 9912,
+    "license": "CDN asset embedded by the source website; confirm applicable image, logo, or template rights before publication"
+  },
+  {
+    "original": "inline data URI in https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/css/devflow-nx.webflow.dc9713a53.min.css",
+    "local": "assets/vendor/webflow/media/webflow-icons.ttf",
+    "local_sha256": "9a50821b46158c264ae8c3bac28c40e317f9ab2b7c5c45b00c7574c7724665c4",
+    "bytes": 1876,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/js/webflow.00a3ba1a.6020759e8b80fad1.js",
+    "local": "assets/vendor/webflow/webflow.00a3ba1a.6020759e8b80fad1.js",
+    "source_sha256": "a6392ab3d4e2ce262f846ac3a80d06185fda86d29d46f8db6a89c6d61952e094",
+    "local_sha256": "a6392ab3d4e2ce262f846ac3a80d06185fda86d29d46f8db6a89c6d61952e094",
+    "bytes": 2032,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/js/webflow.21dcc7e8.152d0614aea2238f.js",
+    "local": "assets/vendor/webflow/webflow.21dcc7e8.152d0614aea2238f.js",
+    "source_sha256": "b7b4cb992fab632e3321e2c3014b0a174039c9bb4a4be6ddabe1d73a6fbb56d8",
+    "local_sha256": "b7b4cb992fab632e3321e2c3014b0a174039c9bb4a4be6ddabe1d73a6fbb56d8",
+    "bytes": 2076,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/js/webflow.8424e613.610b891068a3350f.js",
+    "local": "assets/vendor/webflow/webflow.8424e613.610b891068a3350f.js",
+    "source_sha256": "6975799f2b15ee2807b6f5c4c5f66f5e2cec52e9643cacf56ba07f9d65a0eeb0",
+    "local_sha256": "6975799f2b15ee2807b6f5c4c5f66f5e2cec52e9643cacf56ba07f9d65a0eeb0",
+    "bytes": 2062,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/js/webflow.df66bff2.8cfe18eb84ed7401.js",
+    "local": "assets/vendor/webflow/webflow.df66bff2.8cfe18eb84ed7401.js",
+    "source_sha256": "2788635659a93e5bc5490c8b3e8d4030295f69022dfa7219648d9dfb798b8a0b",
+    "local_sha256": "2788635659a93e5bc5490c8b3e8d4030295f69022dfa7219648d9dfb798b8a0b",
+    "bytes": 2046,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/js/webflow.schunk.3499df6b5f002a70.js",
+    "local": "assets/vendor/webflow/webflow.schunk.3499df6b5f002a70.js",
+    "source_sha256": "dfa87f8a50a95ed227b3827cda5839ed81c545d9a40bd40c8417565b38907746",
+    "local_sha256": "dfa87f8a50a95ed227b3827cda5839ed81c545d9a40bd40c8417565b38907746",
+    "bytes": 11770,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/js/webflow.schunk.4a394eb5af8156f2.js",
+    "local": "assets/vendor/webflow/webflow.schunk.4a394eb5af8156f2.js",
+    "source_sha256": "e227ef2ec8b04995202d6dc049168f8223255629dbb0228a69a60123fdbb6b5f",
+    "local_sha256": "e227ef2ec8b04995202d6dc049168f8223255629dbb0228a69a60123fdbb6b5f",
+    "bytes": 41865,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "https://cdn.prod.website-files.com/67d1a26598ed21d474e1dc9e/js/webflow.schunk.a2b3c6f017aef1ab.js",
+    "local": "assets/vendor/webflow/webflow.schunk.a2b3c6f017aef1ab.js",
+    "source_sha256": "6039bfe65fb190ea4f3d78c37da3f74fbbbffa38f774f6fd87cbadc828faabe7",
+    "local_sha256": "6039bfe65fb190ea4f3d78c37da3f74fbbbffa38f774f6fd87cbadc828faabe7",
+    "bytes": 3323,
+    "license": "Webflow project export; confirm applicable export entitlement and template license before publication"
+  },
+  {
+    "original": "https://raw.githubusercontent.com/typekit/webfontloader/master/LICENSE",
+    "local": "assets/vendor/webfontloader/LICENSE.txt",
+    "source_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+    "local_sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+    "bytes": 10173,
+    "license": "Apache-2.0; license copy: assets/vendor/webfontloader/LICENSE.txt"
+  },
+  {
+    "original": "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+    "local": "assets/vendor/webfontloader/webfont-1.6.26.min.js",
+    "source_sha256": "81016ac6be850b72df5d4faa0c3cec8e2c1b0ba0045712144a6766adfad40bee",
+    "local_sha256": "81016ac6be850b72df5d4faa0c3cec8e2c1b0ba0045712144a6766adfad40bee",
+    "bytes": 13188,
+    "license": "Apache-2.0; license copy: assets/vendor/webfontloader/LICENSE.txt"
+  }
+]
